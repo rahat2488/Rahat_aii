@@ -1,0 +1,276 @@
+277|5|One Word Substitution|encyclopedia — Book of all knowledge|বিশ্বকোষ|
+278|5|One Word Substitution|mammal|স্তন্যপায়ী প্রাণী|
+279|5|One Word Substitution|surname — family name|পদবি|
+280|5|One Word Substitution|Autobiography — life story written by myself|আত্মজীবনী|
+281|5|One Word Substitution|Encyclopedia — Book of all knowledge|বিশ্বকোষ|
+282|5|One Word Substitution|Horizon — where earth and sky meet|দিগন্ত|
+283|5|One Word Substitution|ecological — environmental|পরিবেশগত|
+284|5|One Word Substitution|Altruistic|পরোপকারী, যে অন্যের ভালো চায়|
+285|5|One Word Substitution|Homonym|সমোচ্চারিত/সমবানান ভিন্নার্থক শব্দ|
+286|5|One Word Substitution|Mythology — old story of God|পুরাণ|
+287|5|One Word Substitution|genetics — science of heredity|বংশগতিবিদ্যা|
+288|5|One Word Substitution|lexicographer — who write dictionary|অভিধানপ্রণেতা|
+289|5|One Word Substitution|Intelectual — Reads and thinks more|বুদ্ধিজীবী|সঠিক: Intellectual
+290|5|One Word Substitution|fantasy — imagination|কল্পনা|
+291|5|One Word Substitution|Pisciculture — Related to fish|মৎস্যচাষ|
+292|5|One Word Substitution|Conscientious — work with care|বিবেকবান, কর্তব্যনিষ্ঠ|
+293|5|One Word Substitution|Predecessor — prior to|পূর্বসূরি|
+294|5|One Word Substitution|Successor|উত্তরসূরি|
+295|5|One Word Substitution|clang — Ring of bell|ঝনঝন শব্দ|
+296|5|One Word Substitution|calligraphy|হস্তলিপিবিদ্যা|
+297|5|One Word Substitution|exobiology — study in outer space|বহির্জাগতিক জীববিদ্যা|
+298|5|One Word Substitution|psyche — inner or mental health|মন, মানসসত্তা|
+299|5|One Word Substitution|eloquence — talkative|বাগ্মিতা|বইয়ে: বাচাল (= loquacious)
+300|5|One Word Substitution|matriarch|পরিবার/গোষ্ঠীর কত্রী|বইয়ে: মাতৃতান্ত্রিক
+301|5|One Word Substitution|Patriarch|পরিবার/গোষ্ঠীপতি|বইয়ে: পিতৃতান্ত্রিক
+302|5|One Word Substitution|matricide|মাতৃহত্যা|
+303|5|One Word Substitution|Patricide|পিতৃহত্যা|
+304|5|One Word Substitution|Fratricide|ভ্রাতৃহত্যা|
+305|5|One Word Substitution|Regicide|রাজহত্যা|
+306|5|One Word Substitution|Philatelist — who collect stump|ডাকটিকিট সংগ্রাহক|সঠিক: stamp
+307|5|One Word Substitution|Biodiversity|জীববৈচিত্র্য|
+308|5|One Word Substitution|Ballad — narrative poem|গাথাকাব্য|
+309|5|One Word Substitution|Autocrate — Rule by one|স্বৈরশাসক|সঠিক: Autocrat
+310|5|One Word Substitution|Conjecture — doubt full|অনুমান|সঠিক: doubtful
+311|5|One Word Substitution|Paraniod — psychology|অমূলক সন্দেহগ্রস্ত|সঠিক: Paranoid
+312|5|One Word Substitution|habeas — basic right of prisoner|হেবিয়াস (কর্পাস): বন্দিকে আদালতে হাজির করার অধিকার|
+313|5|One Word Substitution|chivalrous — courteous or|বীরোচিত, সৌজন্যশীল|বইয়ে: নারীলোলুপ (ভুল)
+314|5|One Word Substitution|elegy — Song of lamentation|শোককবিতা|
+315|5|One Word Substitution|Accomplice — help in crime|দুষ্কর্মের সহযোগী|
+316|5|One Word Substitution|Forgoneconclusion — Anticipated end|পূর্বনির্ধারিত পরিণতি|সঠিক: Foregone conclusion
+317|5|One Word Substitution|Fraud — who cheat other|প্রতারক|
+318|5|One Word Substitution|Archipelago — many island|দ্বীপপুঞ্জ|
+319|5|One Word Substitution|Forgone conclusion — Anticipated end|পূর্বনির্ধারিত পরিণতি|সঠিক: Foregone
+320|5|One Word Substitution|Fraud — who cheat other|প্রতারক|
+321|5|One Word Substitution|Archipelago — many island|দ্বীপপুঞ্জ|
+322|5|One Word Substitution|Paradox — combination of opposite quality|আপাতবিরোধী সত্য|
+323|5|One Word Substitution|Philologist — study of language|ভাষাতত্ত্ববিদ|
+324|5|One Word Substitution|epitaph — written in tomb|সমাধিলিপি (কবরে লেখা)|
+325|5|One Word Substitution|Prodigious — Physical ability|বিস্ময়কর, বিশাল|সংজ্ঞাটি যথার্থ নয়
+326|5|One Word Substitution|Pandemic|বিশ্বে মহামারি|
+327|5|One Word Substitution|Epidemic|দেশে/অঞ্চলে মহামারি|
+328|5|One Word Substitution|Nightmare — frighten dream|দুঃস্বপ্ন|
+329|5|One Word Substitution|Bibliography — list of Book|গ্রন্থপঞ্জি|
+330|5|One Word Substitution|Asylum — political refugee|আশ্রয়|
+331|5|One Word Substitution|Pedestrian|পথচারী|
+332|5|One Word Substitution|herbivore — Animal who eats vegetable|তৃণভোজী|
+333|5|One Word Substitution|Epicurean — Eat, drink, Merry|ভোগবাদী|
+334|5|One Word Substitution|Pilgrim — Journey to holy place|তীর্থযাত্রী|
+335|5|One Word Substitution|ornithology — study of bird|পক্ষীবিদ্যা|
+336|5|One Word Substitution|Ring muster — Circus performer|সার্কাস পরিচালক|সঠিক: Ringmaster
+337|5|One Word Substitution|Adept — capable-skilled|দক্ষ|
+338|5|One Word Substitution|Dessert|মিষ্টান্ন|
+339|5|One Word Substitution|Desert|মরুভূমি|
+340|5|One Word Substitution|Theology — study of religion|ধর্মতত্ত্ব|
+341|5|One Word Substitution|etymology — origin of the word|ব্যুৎপত্তিবিদ্যা|
+342|5|One Word Substitution|Immerse — power|নিমজ্জিত করা|বইয়ে: power = তীব্র (ভুল)
+343|5|One Word Substitution|Homemaker — lady servant|গৃহিণী/গৃহ ব্যবস্থাপক|servant নয়
+344|5|One Word Substitution|pedagogy — method of teaching|শিক্ষণবিজ্ঞান|
+345|5|One Word Substitution|monologue — speech by one|একক সংলাপ|
+346|6|One Word Substitution|Dialogue — speech by two|সংলাপ|
+347|6|One Word Substitution|introvert — self-absorbed|অন্তর্মুখী|
+348|6|One Word Substitution|Prologue — first speech|প্রস্তাবনা|
+349|6|One Word Substitution|Epilogue — last speech|উপসংহার|
+350|6|One Word Substitution|veterinary|পশু চিকিৎসা সংক্রান্ত|
+351|6|One Word Substitution|Millennium — ১০০০ year|সহস্রাব্দ|
+352|6|One Word Substitution|Decade — ১০ years|দশক|
+353|6|One Word Substitution|Geriatrics — old people|বার্ধক্যরোগবিদ্যা|
+354|6|One Word Substitution|Pediatrics — children|শিশুরোগবিদ্যা|
+355|6|One Word Substitution|Pragmatic — practical|বাস্তববাদী|
+356|6|One Word Substitution|omniscient — who know all|সর্বজ্ঞ|
+357|6|One Word Substitution|taciturn — talk less|স্বল্পভাষী|
+358|6|One Word Substitution|Fatalist — Believe in fate|অদৃষ্টবাদী|
+359|6|One Word Substitution|utopia — where all is perfect|কল্পরাজ্য|
+360|6|One Word Substitution|apiary|মৌমাছি পালনকেন্দ্র|বইয়ে: মৌচাক (= beehive)
+361|6|One Word Substitution|De June — By law|আইনত|সঠিক: De jure
+362|6|One Word Substitution|Greek to|দুর্বোধ্য, অজানা|
+363|6|One Word Substitution|Posterity — later generation|উত্তরপুরুষ|
+364|6|One Word Substitution|Theocracy — church|ধর্মতন্ত্র|
+365|6|One Word Substitution|Kennel — when dog stay|কুকুরের ঘর|সঠিক: where
+366|6|Group Verb|took off|যাত্রা শুরু করা|
+367|6|Group Verb|went off|বেজে ওঠা / বিস্ফোরণ|
+368|6|Group Verb|made of|গঠিত (উপাদান দৃশ্যমান)|
+369|6|Group Verb|made from|গঠিত (উপাদান অদৃশ্য)|
+370|6|Group Verb|Run down|সমালোচনা করা|
+371|6|Group Verb|marry off|বিয়ে দেওয়া|
+372|6|Group Verb|marry to|বিয়ে করা/দেওয়া|
+373|6|Group Verb|account for-give explanation|ব্যাখ্যা দেওয়া, দায়ী হওয়া|
+374|6|Group Verb|Knocking out-defeating|পরাজিত করা|
+375|6|Group Verb|come down with|রোগে আক্রান্ত হওয়া|
+376|6|Group Verb|make out-Figure out|বুঝতে পারা|
+377|6|Group Verb|went after-pursued|পিছু ছোটা|
+378|6|Group Verb|broke down|ভেঙে পড়া|
+379|6|Group Verb|write down- set down|লিখে রাখা|
+380|6|Group Verb|brought up|লালনপালন করা|
+381|6|Group Verb|Fall behind on- fell flat|পিছিয়ে পড়া / ব্যর্থ হওয়া|fell flat = ব্যর্থ হওয়া
+382|6|Group Verb|cast aside|ছুড়ে ফেলা|
+383|6|Group Verb|comes off-take place|অনুষ্ঠিত হওয়া|
+384|6|Group Verb|falling off|কমে যাওয়া|
+385|6|Group Verb|takes after|দেখতে/স্বভাবে একই হওয়া|
+386|6|Group Verb|turn UP|হাজির/দৃশ্যমান হওয়া|
+387|6|Group Verb|come by|পাওয়া|
+388|6|Group Verb|start-up|শুরু|
+389|6|Group Verb|Keep up with|তাল মিলিয়ে চলা|
+390|6|Group Verb|Give vent-to|রাগ ঝাড়া|
+391|6|Group Verb|Go up|উপরে ওঠা|
+392|6|Group Verb|set out- set to work|শুরু করা|
+393|6|Group Verb|turn out|পরিণত হওয়া|
+394|6|Group Verb|Ran at|ধাওয়া/আক্রমণ করা|
+395|6|Group Verb|ruled out|বাতিল করা|বইয়ে: শাসন
+396|6|Group Verb|bring up|উত্থাপন করা|
+397|6|Group Verb|hold out-offer|প্রস্তাব করা|
+398|6|Group Verb|take away|সরিয়ে নেওয়া|
+399|6|Group Verb|get over|কাটিয়ে ওঠা|
+400|6|Group Verb|blows of|নির্গত হওয়া|সম্ভবত blows off
+401|6|Group Verb|put us up|কাউকে আশ্রয় দেওয়া|
+402|6|Group Verb|'see off|বিদায় জানানো|
+403|6|Group Verb|Go down and up|দাম কমা-বাড়া|
+404|6|Group Verb|Break into|ভেঙে প্রবেশ করা|
+405|6|Group Verb|come across-Run into|হঠাৎ সাক্ষাৎ পাওয়া|
+406|6|Group Verb|break off-divorce|সম্পর্ক ছিন্ন করা|
+407|6|Group Verb|made up for- penalty for|ক্ষতিপূরণ করা|
+408|6|Group Verb|get through|পড়ে শেষ করা|
+409|6|Group Verb|cut off|বিচ্ছিন্ন করা|
+410|6|Group Verb|break out|ছড়িয়ে পড়া|
+411|6|Group Verb|down done away with|বাতিল করা|সঠিক: done away with
+412|6|Group Verb|call on|সাক্ষাৎ করতে যাওয়া, আহ্বান|
+413|6|Group Verb|come upon|হঠাৎ পাওয়া|বইয়ে: নিয়ে আসা
+414|6|Group Verb|Keep away-from|দূরে থাকা|
+415|7|Group Verb|look up to-admire|শ্রদ্ধা/প্রশংসা করা|
+416|7|Group Verb|take of|খুলে ফেলা|সঠিক: take off
+417|7|Group Verb|pass for- qualify|গণ্য হওয়া / পাশ করা|
+418|7|Group Verb|step up|পদক্ষেপ নেওয়া, বাড়ানো|
+419|7|Group Verb|bounced back-nice comeback|ঘুরে দাঁড়ানো|
+420|7|Group Verb|get off|(যান থেকে) নামা, বের হওয়া|
+421|7|Group Verb|come about|ঘটা|
+422|7|Group Verb|rundown to|গড়িয়ে পড়া|সঠিক: run down
+423|7|Group Verb|Turn on|চালু করা|
+424|7|Group Verb|Turn off|বন্ধ করা|
+425|7|Group Verb|Turn out-come out|প্রকাশ পাওয়া|
+426|7|Group Verb|fell off|পড়ে যাওয়া|
+427|7|Group Verb|blow away|বাতাসে উড়িয়ে নেওয়া|
+428|7|Group Verb|ran over|চাপা দেওয়া|
+429|7|Group Verb|point out|নির্দিষ্ট করে দেখানো|
+430|7|Group Verb|passed himself of|নিজেকে (অন্য পরিচয়ে) জাহির করা|সঠিক: passed himself off
+431|7|Group Verb|run down|চিন্তিত|run down = ক্লান্ত/অবসন্ন
+432|7|Group Verb|hold back|ইতস্তত করা, দমিয়ে রাখা|
+433|7|Group Verb|give away- input to-ascribe|প্রদান করা / আরোপ করা|সঠিক: impute to
+434|7|Group Verb|take off|যাত্রা শুরু|
+435|7|Group Verb|act on-tell upon|ক্ষতি করা|
+436|7|Group Verb|food for thought|চিন্তার বিষয়|
+437|7|Group Verb|taken down|হতাশ; লিখে নেওয়া|
+438|7|Group Verb|carry out|পালন করা|
+439|7|Idioms & Phrases|sit in the fence-neutral|নিরপেক্ষ থাকা|সঠিক: on the fence
+440|7|Idioms & Phrases|in no time-verry soon- by and by|অচিরেই|
+441|7|Idioms & Phrases|get along with-adjust|মানিয়ে চলা|
+442|7|Idioms & Phrases|magnum opus|শ্রেষ্ঠ রচনা|
+443|7|Idioms & Phrases|cul-de-sac dead end-impose|কানাগলি|সম্ভবত impasse
+444|7|Idioms & Phrases|Bring to Book-Rebuke|শাস্তি/বকা দেওয়া|
+445|7|Idioms & Phrases|Beating in the bush|মূল প্রসঙ্গ এড়িয়ে যাওয়া|প্রচলিত: beating about the bush
+446|7|Idioms & Phrases|to lose heart|হতাশ হওয়া|
+447|7|Idioms & Phrases|Dog days-hot weather|গ্রীষ্মের প্রচণ্ড গরমের দিন|
+448|7|Idioms & Phrases|out and out-thoroughly|পুরোপুরি|
+449|7|Idioms & Phrases|a piece of cake|সহজ কাজ|
+450|7|Idioms & Phrases|a dime a dozen-common|সহজলভ্য, সাধারণ|
+451|7|Idioms & Phrases|a white elephant-verry costly|ব্যয়বহুল অথচ অকেজো বস্তু|
+452|7|Idioms & Phrases|Bottom line-essential point|মূল কথা|
+453|7|Idioms & Phrases|to smell a rat-suspicious|সন্দেহ করা|
+454|7|Idioms & Phrases|let thing slide-ignore|উপেক্ষা করা|
+455|7|Idioms & Phrases|at low ebb-Decreasing|অবনতির দিকে, ভাটা|
+456|7|Idioms & Phrases|leave no stone unturned|সর্বোচ্চ চেষ্টা করা|
+457|7|Idioms & Phrases|By hook or by crook|যেকোনো উপায়ে|
+458|7|Idioms & Phrases|Bottom of my heart|অন্তরের অন্তস্তল থেকে|
+459|7|Idioms & Phrases|Hitting below the belt|অসদুপায় অবলম্বন|
+460|7|Idioms & Phrases|get out of hand|নিয়ন্ত্রণের বাইরে যাওয়া|
+461|7|Idioms & Phrases|Down to earth-realistic-pragmatic|বাস্তববাদী, নিরহংকার|
+462|7|Idioms & Phrases|In high spirit-happy-cheerful|প্রফুল্ল|
+463|7|Idioms & Phrases|give a hand-help|সাহায্য করা|
+464|7|Idioms & Phrases|for good|চিরতরে|
+465|7|Idioms & Phrases|put off- postpone|স্থগিত করা|
+466|7|Idioms & Phrases|By all means-By no means|অবশ্যই / কোনোভাবেই নয়|
+467|7|Idioms & Phrases|Bon Voyage-happy Journey|যাত্রা শুভ হোক|
+468|7|Idioms & Phrases|To hit the roof-to be angry|রেগে আগুন হওয়া|
+469|7|Idioms & Phrases|Home maker- house wife|গৃহিণী|
+470|7|Idioms & Phrases|end in smoke|ব্যর্থতায় পর্যবসিত হওয়া|
+471|7|Idioms & Phrases|Turn on a deaf ear-regard-ignore|কর্ণপাত না করা|সঠিক: turn a deaf ear; disregard
+472|7|Idioms & Phrases|hared nut to crack- strong person|কঠিন সমস্যা/দুর্দমনীয় ব্যক্তি|সঠিক: hard nut
+473|7|Idioms & Phrases|Hole and coroner|গোপনে|সঠিক: Hole and corner
+474|7|Idioms & Phrases|Blue chips- safe investment|নিরাপদ বিনিয়োগ|
+475|7|Idioms & Phrases|Sault of life|অতি মূল্যবান জিনিস|সঠিক: Salt of life
+476|7|Idioms & Phrases|homogeneous-same kinds|সমজাতীয়|
+477|7|Idioms & Phrases|a chilis heel-weak point|দুর্বল দিক|সঠিক: Achilles' heel
+478|7|Idioms & Phrases|By large-mostly-on the whole|মোটের ওপর|সঠিক: By and large
+479|7|Idioms & Phrases|read between the gap-hidden meaning|অন্তর্নিহিত অর্থ বোঝা|প্রচলিত: between the lines
+480|7|Idioms & Phrases|To move heaven and earth|সর্বোচ্চ চেষ্টা করা|
+481|7|Idioms & Phrases|equivocation-paradox two contrary thing in the same statement|দ্ব্যর্থক/পরস্পরবিরোধী কথা|
+482|7|Idioms & Phrases|through old coaters-discourage|নিরুৎসাহিত করা|সঠিক: throw cold water
+483|7|Idioms & Phrases|obnoxious-unpleasant|আপত্তিকর, বিরক্তিকর|
+484|8|Idioms & Phrases|once in a blue moon-very rare|কালেভদ্রে|
+485|8|Idioms & Phrases|To do away with|বাতিল করা, দূর করা|বইয়ে: মুক্তি পাওয়া
+486|8|Idioms & Phrases|call to mind-remind-bear in mind|স্মরণ করা|
+487|8|Idioms & Phrases|take into account-consider|বিবেচনা করা|
+488|8|Idioms & Phrases|Raise one's eyebrow-surprise|বিস্ময় প্রকাশ করা|
+489|8|Idioms & Phrases|to keep one's head|শান্ত থাকা|
+490|8|Idioms & Phrases|verbose speech|শব্দবহুল বক্তৃতা|
+491|8|Idioms & Phrases|Block head|গাধা, নিরেট বোকা|
+492|8|Idioms & Phrases|through thick and thin -Under all condition|সুখে-দুঃখে, সব অবস্থায়|
+493|8|Idioms & Phrases|Head in the cloud-day dreamed|কল্পনার জগতে থাকা|
+494|8|Idioms & Phrases|Speed money-hush money-bribe|ঘুষ|
+495|8|Idioms & Phrases|olive branch - symbol of peace|শান্তির প্রতীক|
+496|8|Idioms & Phrases|turn down-decline-cancel|প্রত্যাখ্যান করা|
+497|8|Idioms & Phrases|Red letter day|স্মরণীয় দিন|
+498|8|Idioms & Phrases|give up|ত্যাগ করা|
+499|8|Idioms & Phrases|at stake - in danger|ঝুঁকির মুখে|
+500|8|Idioms & Phrases|cut and dry- Hard and soft-fixed|ধরাবাঁধা, পূর্বনির্ধারিত|
+501|8|Idioms & Phrases|Hold water- bear examination|যুক্তিতে টেকা|
+502|8|Idioms & Phrases|Birds eye view|এক নজরে দেখা|
+503|8|Idioms & Phrases|Pin money|হাত খরচ|
+504|8|Idioms & Phrases|fall into line-agree-eye to eye|একমত হওয়া|
+505|8|Idioms & Phrases|yellow dog|নীচ ব্যক্তি|
+506|8|Idioms & Phrases|Tooth and nail-heart and soul|প্রাণপণে|
+507|8|Idioms & Phrases|To break the ice|নীরবতা ভেঙে কথা শুরু করা|
+508|8|Idioms & Phrases|crocodile-tear|মায়াকান্না|
+509|8|Idioms & Phrases|come into force- make effective|কার্যকর হওয়া|
+510|8|Idioms & Phrases|to make a living|জীবিকা উপার্জন করা|
+511|8|Idioms & Phrases|under the gun-under threat|হুমকির মুখে|
+512|8|Idioms & Phrases|lions share|সিংহভাগ|
+513|8|Idioms & Phrases|Bring to pass-cause to happen|ঘটানো|
+514|8|Idioms & Phrases|Kith and kin|আত্মীয়স্বজন|
+515|8|Idioms & Phrases|in a nut shell-brief-short|সংক্ষেপে|
+516|8|Idioms & Phrases|Blow out-alleviates|প্রশমিত করা; নিভানো|
+517|8|Idioms & Phrases|after one's own heart|মনের মতো|
+518|8|Idioms & Phrases|make good-redress|ক্ষতিপূরণ করা|
+519|8|Idioms & Phrases|a hot potato-current issue|বিতর্কিত সমস্যা|
+520|8|Idioms & Phrases|soft soap-flatler =|তোষামোদ করা|সঠিক: flatter
+521|8|Idioms & Phrases|a machiaville-cunning person|ধূর্ত ব্যক্তি|সঠিক: Machiavelli
+522|8|Idioms & Phrases|at daggers drawn = point of fighting|চরম শত্রুতাপূর্ণ|
+523|8|Idioms & Phrases|look down upon|ঘৃণা/অবজ্ঞা করা|
+524|8|Idioms & Phrases|once for all-Bag and Baggage|চিরতরে / তল্পিতল্পাসহ|দুটি আলাদা অর্থ
+525|8|Idioms & Phrases|at large|স্বাধীন, মুক্ত|
+526|8|Idioms & Phrases|To the backbone|হাড়ে হাড়ে|
+527|8|Idioms & Phrases|a fish out of water|অস্বস্তিকর অবস্থা|
+528|8|Idioms & Phrases|with open arms-warmly|সাদরে|
+529|8|Idioms & Phrases|all at once- Suddenly|হঠাৎ|
+530|8|Idioms & Phrases|call it a day-finish, end|দিনের কাজ শেষ করা|
+531|8|Idioms & Phrases|castle in the air-day dream|আকাশকুসুম কল্পনা|
+532|8|Idioms & Phrases|wear and tear-depreciation|ক্ষয়ক্ষতি|
+533|8|Idioms & Phrases|make headway|উন্নতি করা|
+534|8|Idioms & Phrases|bull story-silly story|আষাঢ়ে গল্প|প্রচলিত: cock and bull story
+535|8|Idioms & Phrases|a snaile peace-slowly-By degree|ধীর গতিতে|সঠিক: snail's pace
+536|8|Idioms & Phrases|from frying pan into fire|আরও খারাপ অবস্থায় পড়া|
+537|8|Idioms & Phrases|stand up for-defend|সমর্থন করা|
+538|8|Idioms & Phrases|get one's goat-disturb someone|বিরক্ত করা|
+539|8|Idioms & Phrases|man of letter|জ্ঞানী ব্যক্তি, সাহিত্যিক|
+540|8|Idioms & Phrases|man of words|এক কথার লোক|প্রচলিত: man of his word
+541|8|Idioms & Phrases|eat one's word-apologize|কথা ফিরিয়ে ক্ষমা চাওয়া|
+542|8|Idioms & Phrases|at time - occasionally|মাঝে মাঝে|সঠিক: at times
+543|8|Idioms & Phrases|on and on|ক্রমাগত|
+544|8|Idioms & Phrases|sine die- uncertain-unsure|অনির্দিষ্টকালের জন্য|
+545|8|Idioms & Phrases|pass away-die-kick the bucket|মারা যাওয়া|
+546|8|Idioms & Phrases|Blue Book-govt. publication|সরকারি প্রকাশনা|
+547|8|Idioms & Phrases|Carry the day-win|জয়ী হওয়া|
+548|8|Idioms & Phrases|at home|দক্ষ, স্বচ্ছন্দ|
+549|8|Idioms & Phrases|a gala day-festival day|উৎসবের দিন|
+550|8|Idioms & Phrases|catch sight of-see for a moment|এক ঝলক দেখা|
+551|8|Idioms & Phrases|in a fix- trouble half way|হতবুদ্ধি হওয়া, বিপাকে পড়া|
+552|8|Idioms & Phrases|dead letter|অকার্যকর আইন|

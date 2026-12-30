@@ -1,0 +1,276 @@
+553|9|Idioms & Phrases|Friend's and foe|শত্রু ও মিত্র|
+554|9|Idioms & Phrases|well and woe|সুখে দুঃখে|
+555|9|Idioms & Phrases|at a round rate-market prize|চড়া/বাজার দরে|সঠিক: price
+556|9|Idioms & Phrases|pigs fly - impossible|অসম্ভব ঘটনা|
+557|9|Idioms & Phrases|Keep your chin up-brave|সাহস রাখা|
+558|9|Idioms & Phrases|take to task-Rebuke-punish|তিরস্কার করা|
+559|9|Idioms & Phrases|pull well with-friendly|বনিবনা থাকা|
+560|9|Idioms & Phrases|all but- nearly, almost|প্রায়|
+561|9|Idioms & Phrases|an old hand|অভিজ্ঞ ব্যক্তি|
+562|9|Idioms & Phrases|out of date|অচল, সেকেলে|
+563|9|Idioms & Phrases|imbibe-drink|পান করা, আত্মস্থ করা|
+564|9|Idioms & Phrases|But for- without|ব্যতীত, না থাকলে|
+565|9|Idioms & Phrases|inavoidable-permanent|অবশ্যম্ভাবী|সঠিক: unavoidable
+566|9|Idioms & Phrases|is po fact-by the fact itself.|সেই তথ্যাবলেই|সঠিক: ipso facto
+567|9|Idioms & Phrases|butterflies in stomach-nervous|উদ্বিগ্ন|
+568|9|Idioms & Phrases|lingua franca = common language|সর্বজনীন যোগাযোগের ভাষা|
+569|9|Idioms & Phrases|look over-examine|পরীক্ষা করা|
+570|9|Idioms & Phrases|modus operandi-method of working|কার্যপদ্ধতি|
+571|9|Idioms & Phrases|epitomize-summaries|সারসংক্ষেপ করা; মূর্ত প্রতীক হওয়া|
+572|9|Idioms & Phrases|tells upon|ক্ষতি করা|
+573|9|Idioms & Phrases|one's nose in the air- be proud|অহংকারী হওয়া|
+574|9|Idioms & Phrases|flare up-angry,|হঠাৎ রেগে ওঠা|
+575|9|Idioms & Phrases|Greek to = understand nothing|দুর্বোধ্য|
+576|9|Idioms & Phrases|Hue and cry-noisy|হইচই|
+577|9|Idioms & Phrases|Fare cry- long distance|অনেক দূরের ব্যবধান|সঠিক: Far cry
+578|9|Idioms & Phrases|Bad blood|শত্রুতা|
+579|9|Idioms & Phrases|Blue Blood|আভিজাত্য|
+580|9|Idioms & Phrases|Swan song|শেষ কর্ম|
+581|9|Idioms & Phrases|silver lining - hope|আশার আলো|
+582|9|Idioms & Phrases|call on-visit|সাক্ষাৎ করা|
+583|9|Idioms & Phrases|dark horse|অজ্ঞাত প্রতিদ্বন্দ্বী|
+584|9|Idioms & Phrases|outset-begin-start-inaugurate|সূচনা|
+585|9|Idioms & Phrases|the die cast|অপরিবর্তনীয় সিদ্ধান্ত|প্রচলিত: the die is cast
+586|9|Idioms & Phrases|cut out-give up|ছেড়ে দেওয়া|
+587|9|Idioms & Phrases|at a pinch - case of emergency|জরুরি প্রয়োজনে|
+588|9|Idioms & Phrases|cat out of the bag|গোপন কথা ফাঁস|
+589|9|Idioms & Phrases|on the eve-Just before|প্রাক্কালে|
+590|9|Idioms & Phrases|weal and woe|সুখ-দুঃখ|
+591|9|Idioms & Phrases|pros and cons- in and out|ভালো-মন্দ, খুঁটিনাটি|
+592|9|Idioms & Phrases|get one's idea|ধারণা বুঝতে পারা|
+593|9|Idioms & Phrases|Six and seven|এলোমেলো|সঠিক: at sixes and sevens
+594|9|Idioms & Phrases|Black and white- written|লিখিত আকারে|
+595|9|Idioms & Phrases|From hand to mouth|দিন আনে দিন খায়|
+596|9|Idioms & Phrases|cut of the corner-take shortcut|সংক্ষিপ্ত পথ ধরা|সঠিক: cut off the corner
+597|9|Idioms & Phrases|mow down-to kill a large|নির্বিচারে বহু হত্যা|
+598|9|Idioms & Phrases|Black and blue-surely|মেরে কালশিটে ফেলা|surely অর্থটি ভুল
+599|9|Idioms & Phrases|To catch one's eyes - attract|দৃষ্টি আকর্ষণ করা|
+600|9|Idioms & Phrases|put an end to stop|অবসান ঘটানো|
+601|9|Idioms & Phrases|to cry for moon-impossible|অসম্ভব কিছু চাওয়া|
+602|9|Idioms & Phrases|odds and ends|টুকিটাকি|
+603|9|Idioms & Phrases|Bull market-rising price|তেজি বাজার|
+604|9|Idioms & Phrases|bean market - falling|মন্দা বাজার|সঠিক: bear market
+605|9|Idioms & Phrases|To pay through the nose- high price|চড়া দাম দেওয়া|
+606|9|Idioms & Phrases|a bad egg-unreliable person|অবিশ্বস্ত/অসৎ লোক|
+607|9|Idioms & Phrases|comes off-to be held program|অনুষ্ঠিত হওয়া|
+608|9|Idioms & Phrases|red handed with proof|হাতেনাতে|
+609|9|Idioms & Phrases|out and about -active|সুস্থ হয়ে চলাফেরা করা, সক্রিয়|
+610|9|Idioms & Phrases|To drive home-back to original position|ভালোভাবে বুঝিয়ে দেওয়া|সংজ্ঞাটি ভুল
+611|9|Idioms & Phrases|at the eleventh hour|শেষ মুহূর্তে|
+612|9|Idioms & Phrases|Bid adieu-good bye|বিদায় জানানো|
+613|9|Idioms & Phrases|take to one's heel- to escape|চম্পট দেওয়া|
+614|9|Idioms & Phrases|a white lie-harmless lie|নির্দোষ মিথ্যা|
+615|9|Idioms & Phrases|die in harness - die in business|কর্মরত অবস্থায় মৃত্যু|
+616|9|Idioms & Phrases|Round table conference-Political issue|গোলটেবিল বৈঠক|
+617|9|Idioms & Phrases|statuesque - existing condition|বিদ্যমান অবস্থা|সঠিক: status quo
+618|9|Idioms & Phrases|of late-recently|সম্প্রতি|
+619|9|Idioms & Phrases|Bite your tongue-be silent.|চুপ থাকা|
+620|9|Idioms & Phrases|Eat a humble pie-humiliation|অপমান স্বীকার করা|
+621|9|Idioms & Phrases|Fag end-at last|শেষাংশ|
+622|10|Idioms & Phrases|sharp practice-dishonest business|অসাধু কারবার|
+623|10|Idioms & Phrases|hand are full-very busy|খুব ব্যস্ত|
+624|10|Idioms & Phrases|Habeas corpus-basic Right of prisoner.|বন্দিকে আদালতে হাজির করার অধিকার|
+625|10|Idioms & Phrases|Big guns-renowned person|প্রভাবশালী ব্যক্তি|
+626|10|Idioms & Phrases|Burning question-important question|জ্বলন্ত প্রশ্ন|
+627|10|Idioms & Phrases|all in all|সর্বেসর্বা|
+628|10|Idioms & Phrases|watch out-be careful-over the top|সতর্ক থাকা|over the top = বাড়াবাড়ি
+629|10|Idioms & Phrases|Baz saw-barking like a dog|—|অর্থ নিশ্চিত নয়; শিক্ষকের সঙ্গে মিলিয়ে নিন
+630|10|Idioms & Phrases|Con artist-Questionable man|প্রতারক|
+631|10|Parts of Speech|wastage (noun)|অপচয় করা|
+632|10|Parts of Speech|Waste (verb)|অপচয় করা|
+633|10|Parts of Speech|Humanity (noun)|মানবতা|
+634|10|Parts of Speech|Humane (adj.)|মানবতা|
+635|10|Parts of Speech|Humanize (verb)|মানবতা|
+636|10|Parts of Speech|Boredom (noun)|বিরক্ত করা|
+637|10|Parts of Speech|Boring (adj.)|বিরক্ত করা|
+638|10|Parts of Speech|Bore (verb)|বিরক্ত করা|
+639|10|Parts of Speech|Excitement (noun)|উত্তেজিত/প্রফুল্ল করা|
+640|10|Parts of Speech|exciting (adj.)|উত্তেজিত/প্রফুল্ল করা|
+641|10|Parts of Speech|excite (verb)|উত্তেজিত/প্রফুল্ল করা|
+642|10|Parts of Speech|Foment (verb)|সেঁক দেওয়া; উসকানি দেওয়া|
+643|10|Parts of Speech|loss (noun)|হারানো/ক্ষতি|loose = ঢিলা; lose-এর রূপ lost
+644|10|Parts of Speech|loose/lost (adj.)|হারানো/ক্ষতি|loose = ঢিলা; lose-এর রূপ lost
+645|10|Parts of Speech|lose (verb)|হারানো/ক্ষতি|loose = ঢিলা; lose-এর রূপ lost
+646|10|Parts of Speech|Tormentor (noun)|উৎপীড়ক|
+647|10|Parts of Speech|Origin (noun)|উৎপত্তি|
+648|10|Parts of Speech|original (adj.)|উৎপত্তি|
+649|10|Parts of Speech|originate (verb)|উৎপত্তি|
+650|10|Parts of Speech|Pronunciation (noun)|উচ্চারণ করা|
+651|10|Parts of Speech|Pronounce (verb)|উচ্চারণ করা|
+652|10|Parts of Speech|Deterrence (noun)|বাধা দেওয়া|
+653|10|Parts of Speech|Deter (verb)|বাধা দেওয়া|
+654|10|Parts of Speech|Difference (noun)|পার্থক্য|
+655|10|Parts of Speech|Differ (verb)|পার্থক্য|
+656|10|Parts of Speech|arrival (noun)|পৌঁছানো|
+657|10|Parts of Speech|arrive (verb)|পৌঁছানো|
+658|10|Parts of Speech|Removal (noun)|দূর করা|
+659|10|Parts of Speech|Remove (verb)|দূর করা|
+660|10|Parts of Speech|Retrival (noun)|পুনরুদ্ধার করা|সঠিক: Retrieval, Retrieve
+661|10|Parts of Speech|Retrive (verb)|পুনরুদ্ধার করা|সঠিক: Retrieval, Retrieve
+662|10|Parts of Speech|acquisition (noun)|অর্জন করা|
+663|10|Parts of Speech|acquire (verb)|অর্জন করা|
+664|10|Parts of Speech|Prediction (noun)|ভবিষ্যদ্বাণী|
+665|10|Parts of Speech|Predict (verb)|ভবিষ্যদ্বাণী|
+666|10|Parts of Speech|Reminisce (verb)|অতীত স্মরণ|
+667|10|Parts of Speech|Grandeur (noun)|জাঁকজমক|Grand সাধারণত adjective
+668|10|Parts of Speech|Grand (verb)|জাঁকজমক|Grand সাধারণত adjective
+669|10|Parts of Speech|Reproduction (noun)|প্রজনন|বইয়ে: প্রজনন স্বাস্থ্য
+670|10|Parts of Speech|Departure (noun)|ছেড়ে যাওয়া|
+671|10|Parts of Speech|Depart (verb)|ছেড়ে যাওয়া|
+672|10|Parts of Speech|Number (noun)|গণনা করা|
+673|10|Parts of Speech|Number (verb)|গণনা করা|
+674|10|Parts of Speech|master (noun)|আয়ত্ত করা|
+675|10|Parts of Speech|master (verb)|আয়ত্ত করা|
+676|10|Parts of Speech|mind (noun)|মনে করা, আপত্তি করা|
+677|10|Parts of Speech|mind (verb)|মনে করা, আপত্তি করা|
+678|10|Parts of Speech|appreciation (noun)|প্রশংসা করা|
+679|10|Parts of Speech|appreciate (verb)|প্রশংসা করা|
+680|10|Parts of Speech|width (noun)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+681|10|Parts of Speech|Lenth (noun)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+682|10|Parts of Speech|wide (adj.)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+683|10|Parts of Speech|long (adj.)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+684|10|Parts of Speech|short (adj.)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+685|10|Parts of Speech|widen (verb)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+686|10|Parts of Speech|lengthen (verb)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+687|10|Parts of Speech|shorten (verb)|প্রস্থ, দৈর্ঘ্য; বাড়ানো/কমানো|সঠিক: Length
+688|10|Parts of Speech|Universality (noun)|সর্বজনীন|
+689|10|Parts of Speech|universal (adj.)|সর্বজনীন|
+690|10|Parts of Speech|education (noun)|শিক্ষিত করা|
+691|11|Parts of Speech|educated (adj.)|শিক্ষিত করা|
+692|11|Parts of Speech|educate (verb)|শিক্ষিত করা|
+693|11|Parts of Speech|essence (noun)|প্রয়োজনীয়; সারবস্তু|
+694|11|Parts of Speech|essential (adj.)|প্রয়োজনীয়; সারবস্তু|
+695|11|Parts of Speech|Full (adj.)|পূর্ণ করা|
+696|11|Parts of Speech|Fill (verb)|পূর্ণ করা|
+697|11|Parts of Speech|imagination (noun)|কল্পনা করা|
+698|11|Parts of Speech|imaginative (adj.)|কল্পনা করা|
+699|11|Parts of Speech|imagine (verb)|কল্পনা করা|
+700|11|Parts of Speech|little (adj.)|ছোট করা, তুচ্ছ করা|
+701|11|Parts of Speech|Belittle (verb)|ছোট করা, তুচ্ছ করা|
+702|11|Parts of Speech|Urgency (noun)|জরুরি|
+703|11|Parts of Speech|Urgent (adj.)|জরুরি|
+704|11|Parts of Speech|Rarity (noun)|দুর্লভ|
+705|11|Parts of Speech|Rare (adj.)|দুর্লভ|
+706|11|Parts of Speech|Propel (verb)|সামনে চালিত করা|
+707|11|Parts of Speech|valitidy (noun)|বৈধ|সঠিক: validity
+708|11|Parts of Speech|valid (adj.)|বৈধ|সঠিক: validity
+709|11|Parts of Speech|Moon (noun)|চান্দ্র|
+710|11|Parts of Speech|lunar (adj.)|চান্দ্র|
+711|11|Parts of Speech|virtue (noun)|গুণী, সদ্‌গুণ|
+712|11|Parts of Speech|Virtuous (adj.)|গুণী, সদ্‌গুণ|
+713|11|Parts of Speech|society (noun)|সামাজিকীকরণ|
+714|11|Parts of Speech|Social (adj.)|সামাজিকীকরণ|
+715|11|Parts of Speech|socialize (verb)|সামাজিকীকরণ|
+716|11|Parts of Speech|Sustainable (adj.)|টেকসই|
+717|11|Parts of Speech|sustain (verb)|টেকসই|
+718|11|Parts of Speech|Large (adj.)|বড় করা; নিশ্চিত করা|
+719|11|Parts of Speech|sure (adj.)|বড় করা; নিশ্চিত করা|
+720|11|Parts of Speech|enlarge (verb)|বড় করা; নিশ্চিত করা|
+721|11|Parts of Speech|ensure (verb)|বড় করা; নিশ্চিত করা|
+722|11|Parts of Speech|danger (noun)|বিপদাপন্ন করা|
+723|11|Parts of Speech|dangerous (adj.)|বিপদাপন্ন করা|
+724|11|Parts of Speech|endanger (verb)|বিপদাপন্ন করা|
+725|11|Parts of Speech|combination (noun)|একত্রিত করা|
+726|11|Parts of Speech|combine (verb)|একত্রিত করা|
+727|11|Parts of Speech|Democracy (noun)|গণতান্ত্রিক|সঠিক: Democratic
+728|11|Parts of Speech|Democrative (adj.)|গণতান্ত্রিক|সঠিক: Democratic
+729|11|Parts of Speech|Rigidity (noun)|একরোখা, অনমনীয়|
+730|11|Parts of Speech|Rigid (adj.)|একরোখা, অনমনীয়|
+731|11|Parts of Speech|Sophisticated (adj.)|পরিশীলিত, সম্মানিত, অর্থনৈতিক, অসাধারণ, আনুপাতিক|
+732|11|Parts of Speech|respected (adj.)|পরিশীলিত, সম্মানিত, অর্থনৈতিক, অসাধারণ, আনুপাতিক|
+733|11|Parts of Speech|economic (adj.)|পরিশীলিত, সম্মানিত, অর্থনৈতিক, অসাধারণ, আনুপাতিক|
+734|11|Parts of Speech|extraordinary (adj.)|পরিশীলিত, সম্মানিত, অর্থনৈতিক, অসাধারণ, আনুপাতিক|
+735|11|Parts of Speech|Proportionate (adj.)|পরিশীলিত, সম্মানিত, অর্থনৈতিক, অসাধারণ, আনুপাতিক|
+736|11|Parts of Speech|Bath (noun)|গোসল করা|
+737|11|Parts of Speech|Bathe (verb)|গোসল করা|
+738|11|Parts of Speech|Termination (noun)|ছাঁটাই/সমাপ্ত করা|
+739|11|Parts of Speech|Terminate (verb)|ছাঁটাই/সমাপ্ত করা|
+740|11|Parts of Speech|Decoration (noun)|সাজানো|
+741|11|Parts of Speech|Decorate (verb)|সাজানো|
+742|11|Parts of Speech|Taxation (noun)|কর|
+743|11|Parts of Speech|taxable (adj.)|কর|
+744|11|Parts of Speech|light (noun)|আলোকিত করা|
+745|11|Parts of Speech|enlighten (verb)|আলোকিত করা|
+746|11|Parts of Speech|sea (noun)|সামুদ্রিক|
+747|11|Parts of Speech|marine (adj.)|সামুদ্রিক|
+748|11|Parts of Speech|Density (noun)|ঘনত্ব|
+749|11|Parts of Speech|Dense (adj.)|ঘনত্ব|
+750|11|Parts of Speech|Joy (noun)|আনন্দ|
+751|11|Parts of Speech|Joyful (adj.)|আনন্দ|
+752|11|Parts of Speech|cowardice (noun)|কাপুরুষতা|adjective: cowardly
+753|11|Parts of Speech|coward (adj.)|কাপুরুষতা|adjective: cowardly
+754|11|Parts of Speech|variety (noun)|ভিন্নতা|
+755|11|Parts of Speech|various (adj.)|ভিন্নতা|
+756|11|Parts of Speech|vary (verb)|ভিন্নতা|
+757|11|Parts of Speech|Charity (noun)|দানশীলতা|বইয়ে: দানযোগ্য
+758|11|Parts of Speech|Charitable (adj.)|দানশীলতা|বইয়ে: দানযোগ্য
+759|11|Parts of Speech|winter (noun)|শীত/শীত কাটানো; পানি/পানি দেওয়া|
+760|12|Parts of Speech|water (noun)|শীত/শীত কাটানো; পানি/পানি দেওয়া|
+761|12|Parts of Speech|winter (verb)|শীত/শীত কাটানো; পানি/পানি দেওয়া|
+762|12|Parts of Speech|water (verb)|শীত/শীত কাটানো; পানি/পানি দেওয়া|
+763|12|Parts of Speech|Bafflement (noun)|হতবুদ্ধিকর|
+764|12|Parts of Speech|Baffling (adj.)|হতবুদ্ধিকর|
+765|12|Parts of Speech|Baffle (verb)|হতবুদ্ধিকর|
+766|12|Parts of Speech|productivity. (noun)|উৎপাদন|
+767|12|Parts of Speech|produce (verb)|উৎপাদন|
+768|12|Parts of Speech|genericity (noun)|দয়ালু, উদার|সঠিক: generosity
+769|12|Parts of Speech|Generous (adj.)|দয়ালু, উদার|সঠিক: generosity
+770|12|Parts of Speech|Person (noun)|ব্যক্তি; মূর্ত করা|
+771|12|Parts of Speech|personify (verb)|ব্যক্তি; মূর্ত করা|
+772|12|Parts of Speech|evidence (noun)|সুস্পষ্ট|
+773|12|Parts of Speech|evident (adj.)|সুস্পষ্ট|
+774|12|Parts of Speech|intolerable (adj.)|সহ্য করা|
+775|12|Parts of Speech|tolerate (verb)|সহ্য করা|
+776|12|Parts of Speech|error (noun)|ভুল করা|
+777|12|Parts of Speech|err (verb)|ভুল করা|
+778|12|Parts of Speech|corruption (noun)|দুর্নীতি করা|
+779|12|Parts of Speech|Corrupt (verb)|দুর্নীতি করা|
+780|12|Parts of Speech|Hatred (noun)|ঘৃণা|
+781|12|Parts of Speech|Hate (verb)|ঘৃণা|
+782|12|Parts of Speech|mess (noun)|নোংরা, অগোছালো|
+783|12|Parts of Speech|messy (adj.)|নোংরা, অগোছালো|
+784|12|Parts of Speech|Extremity (noun)|তীব্র, চরম|
+785|12|Parts of Speech|extreme (adj.)|তীব্র, চরম|
+786|12|Parts of Speech|dismissal (noun)|বাতিল/বরখাস্ত করা|
+787|12|Parts of Speech|Dismiss (verb)|বাতিল/বরখাস্ত করা|
+788|12|Parts of Speech|mobile (adj.)|চলমান, অপরিবর্তনীয়, অতুলনীয়, ভঙ্গুর, সতর্ক|
+789|12|Parts of Speech|unchangeable (adj.)|চলমান, অপরিবর্তনীয়, অতুলনীয়, ভঙ্গুর, সতর্ক|
+790|12|Parts of Speech|unparalleled (adj.)|চলমান, অপরিবর্তনীয়, অতুলনীয়, ভঙ্গুর, সতর্ক|
+791|12|Parts of Speech|Fragile (adj.)|চলমান, অপরিবর্তনীয়, অতুলনীয়, ভঙ্গুর, সতর্ক|
+792|12|Parts of Speech|vigilant (adj.)|চলমান, অপরিবর্তনীয়, অতুলনীয়, ভঙ্গুর, সতর্ক|
+793|12|Parts of Speech|Response (noun)|সাড়া দেওয়া|
+794|12|Parts of Speech|Respond (verb)|সাড়া দেওয়া|
+795|12|Parts of Speech|close (noun)|বন্ধ করা; ঘনিষ্ঠ; সমাপ্তি|
+796|12|Parts of Speech|close (adj.)|বন্ধ করা; ঘনিষ্ঠ; সমাপ্তি|
+797|12|Parts of Speech|close (verb)|বন্ধ করা; ঘনিষ্ঠ; সমাপ্তি|
+798|12|Parts of Speech|Repetition (noun)|পুনরাবৃত্তি করা|
+799|12|Parts of Speech|Repeat (verb)|পুনরাবৃত্তি করা|
+800|12|Parts of Speech|Penalty (noun)|জরিমানা, শাস্তি|
+801|12|Parts of Speech|Penal (adj.)|জরিমানা, শাস্তি|
+802|12|Parts of Speech|Bitter (adj.)|তিক্ততা|
+803|12|Parts of Speech|embitter (verb)|তিক্ততা|
+804|12|Parts of Speech|Village (noun)|গ্রাম্য|
+805|12|Parts of Speech|Rural (adj.)|গ্রাম্য|
+806|12|Parts of Speech|advice (noun)|উপদেশ, অনুশীলন; উপদেশ দেওয়া, অনুশীলন করা|সঠিক verb: advise, practise
+807|12|Parts of Speech|Practice (noun)|উপদেশ, অনুশীলন; উপদেশ দেওয়া, অনুশীলন করা|সঠিক verb: advise, practise
+808|12|Parts of Speech|advices (verb)|উপদেশ, অনুশীলন; উপদেশ দেওয়া, অনুশীলন করা|সঠিক verb: advise, practise
+809|12|Parts of Speech|Practices (verb)|উপদেশ, অনুশীলন; উপদেশ দেওয়া, অনুশীলন করা|সঠিক verb: advise, practise
+810|12|Parts of Speech|civilization (noun)|সভ্যতা|
+811|12|Parts of Speech|civil (adj.)|সভ্যতা|
+812|12|Parts of Speech|civilize (verb)|সভ্যতা|
+813|12|Parts of Speech|Benefit (noun)|উপকারী|
+814|12|Parts of Speech|beneficial (adj.)|উপকারী|
+815|12|Parts of Speech|purity. (noun)|শুদ্ধতা|
+816|12|Parts of Speech|pure (adj.)|শুদ্ধতা|
+817|12|Parts of Speech|purify (verb)|শুদ্ধতা|
+818|12|Parts of Speech|Home friend (noun)|ঘর, বন্ধু; ঘরোয়া, বন্ধুসুলভ|
+819|12|Parts of Speech|Homely (adj.)|ঘর, বন্ধু; ঘরোয়া, বন্ধুসুলভ|
+820|12|Parts of Speech|friendly (adj.)|ঘর, বন্ধু; ঘরোয়া, বন্ধুসুলভ|
+821|12|Parts of Speech|contempt (noun)|ঘৃণ্য|
+822|12|Parts of Speech|contemptible (adj.)|ঘৃণ্য|
+823|12|Parts of Speech|Apology. (noun)|ক্ষমা চাওয়া|বইয়ে: ক্ষমা করা
+824|12|Parts of Speech|Apologize (verb)|ক্ষমা চাওয়া|বইয়ে: ক্ষমা করা
+825|12|Parts of Speech|laughter (noun)|হাসি, হাসা|
+826|12|Parts of Speech|laugh (verb)|হাসি, হাসা|
+827|12|Parts of Speech|Knowledge (noun)|জ্ঞান, জানা|
+828|12|Parts of Speech|know (verb)|জ্ঞান, জানা|

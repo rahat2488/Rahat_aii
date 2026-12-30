@@ -1,0 +1,349 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated learner or admin profile for Rahat AI",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "displayName": { "type": "string", "description": "User display name" },
+        "email": { "type": "string", "description": "User email (PII, owner/super_admin only)" },
+        "photoUrl": { "type": "string", "description": "Optional avatar URL" },
+        "streakDays": { "type": "integer", "description": "Consecutive active study days" },
+        "lastActiveDate": { "type": "string", "description": "YYYY-MM-DD local date string" },
+        "themeMode": { "type": "string", "enum": ["LIGHT", "DARK", "SEPIA"] },
+        "totalMcqSolved": { "type": "integer" },
+        "emailVerified": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Must be written with FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Must be written with FieldValue.serverTimestamp()" }
+      },
+      "required": ["uid", "displayName", "streakDays", "totalMcqSolved", "createdAt", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Role grant document managed exclusively by super_admin",
+      "type": "object",
+      "properties": {
+        "targetUid": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "super_admin"] },
+        "grantedBy": { "type": "string" },
+        "note": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["targetUid", "role", "grantedBy", "createdAt", "updatedAt"]
+    },
+    "Question": {
+      "title": "Question",
+      "description": "MCQ question stored in the online bank",
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "optionA": { "type": "string" },
+        "optionB": { "type": "string" },
+        "optionC": { "type": "string" },
+        "optionD": { "type": "string" },
+        "correctIndex": { "type": "integer" },
+        "explanation": { "type": "string" },
+        "subject": { "type": "string", "enum": ["ENGLISH", "BANGLA", "GK", "MIXED"] },
+        "topic": { "type": "string" },
+        "dayNumber": { "type": "integer" },
+        "source": { "type": "string" },
+        "difficulty": { "type": "string", "enum": ["EASY", "MEDIUM", "HARD"] },
+        "vaultFileId": { "type": "string" },
+        "tags": { "type": "array" },
+        "visibility": { "type": "string", "enum": ["org", "private"] },
+        "createdBy": { "type": "string" },
+        "fingerprint": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["text", "optionA", "optionB", "optionC", "optionD", "correctIndex", "subject", "dayNumber", "visibility", "createdBy", "fingerprint", "createdAt", "updatedAt"]
+    },
+    "VaultFile": {
+      "title": "VaultFile",
+      "description": "Metadata for an uploaded Question Bank or Model Test file",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "fileName": { "type": "string" },
+        "fileType": { "type": "string", "enum": ["JSON", "CSV", "TXT", "PDF"] },
+        "category": { "type": "string", "enum": ["QUESTION_BANK", "MODEL_TEST", "TOPIC_TEST", "VOCABULARY"] },
+        "subject": { "type": "string", "enum": ["ENGLISH", "BANGLA", "GK", "MIXED"] },
+        "dayNumber": { "type": "integer" },
+        "questionCount": { "type": "integer" },
+        "errorCount": { "type": "integer" },
+        "visibility": { "type": "string", "enum": ["org", "private"] },
+        "createdBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "fileName", "fileType", "category", "subject", "dayNumber", "questionCount", "visibility", "createdBy", "createdAt", "updatedAt"]
+    },
+    "CustomSet": {
+      "title": "CustomSet",
+      "description": "Mixed/curated exam set created in the Mix & Build Studio",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "subject": { "type": "string", "enum": ["ENGLISH", "BANGLA", "GK", "MIXED"] },
+        "dayNumber": { "type": "integer" },
+        "questionIds": { "type": "array" },
+        "examMode": { "type": "string", "enum": ["ORIGINAL", "SHUFFLE", "SERIAL"] },
+        "durationMinutes": { "type": "integer" },
+        "positiveMark": { "type": "number" },
+        "negativeMark": { "type": "number" },
+        "visibility": { "type": "string", "enum": ["org", "private"] },
+        "createdBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "subject", "dayNumber", "questionIds", "examMode", "durationMinutes", "visibility", "createdBy", "createdAt", "updatedAt"]
+    },
+    "VocabDeck": {
+      "title": "VocabDeck",
+      "description": "Custom vocabulary deck or word entry stored online",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "dayNumber": { "type": "integer" },
+        "description": { "type": "string" },
+        "entryCount": { "type": "integer" },
+        "visibility": { "type": "string", "enum": ["org", "private"] },
+        "createdBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "dayNumber", "entryCount", "visibility", "createdBy", "createdAt", "updatedAt"]
+    },
+    "ActiveSession": {
+      "title": "ActiveSession",
+      "description": "In-progress practice or exam session for seamless resume",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "mode": { "type": "string", "enum": ["PRACTICE", "EXAM"] },
+        "orderMode": { "type": "string", "enum": ["ORIGINAL", "SHUFFLE", "SERIAL"] },
+        "dayNumber": { "type": "integer" },
+        "subject": { "type": "string" },
+        "setId": { "type": "string" },
+        "currentIndex": { "type": "integer" },
+        "totalQuestions": { "type": "integer" },
+        "answeredCount": { "type": "integer" },
+        "positiveMark": { "type": "number" },
+        "negativeMark": { "type": "number" },
+        "startedAtMillis": { "type": "integer" },
+        "deadlineMillis": { "type": "integer" },
+        "questionIdsJson": { "type": "string" },
+        "answersJson": { "type": "string" },
+        "flaggedJson": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "mode", "orderMode", "dayNumber", "currentIndex", "totalQuestions", "answeredCount", "startedAtMillis", "deadlineMillis", "createdAt", "updatedAt"]
+    },
+    "ExamHistory": {
+      "title": "ExamHistory",
+      "description": "Completed exam/practice record",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "mode": { "type": "string", "enum": ["PRACTICE", "EXAM"] },
+        "orderMode": { "type": "string", "enum": ["ORIGINAL", "SHUFFLE", "SERIAL"] },
+        "subject": { "type": "string" },
+        "dayNumber": { "type": "integer" },
+        "totalQuestions": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "wrongCount": { "type": "integer" },
+        "skippedCount": { "type": "integer" },
+        "score": { "type": "number" },
+        "maxScore": { "type": "number" },
+        "positiveMark": { "type": "number" },
+        "negativeMark": { "type": "number" },
+        "elapsedSeconds": { "type": "integer" },
+        "englishCorrect": { "type": "integer" },
+        "englishTotal": { "type": "integer" },
+        "banglaCorrect": { "type": "integer" },
+        "banglaTotal": { "type": "integer" },
+        "gkCorrect": { "type": "integer" },
+        "gkTotal": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "mode", "subject", "dayNumber", "totalQuestions", "correctCount", "wrongCount", "skippedCount", "score", "maxScore", "createdAt"]
+    },
+    "WeakTopic": {
+      "title": "WeakTopic",
+      "description": "Spaced repetition queue item (1, 3, 7, 15 day intervals)",
+      "type": "object",
+      "properties": {
+        "questionId": { "type": "string" },
+        "questionText": { "type": "string" },
+        "subject": { "type": "string" },
+        "topic": { "type": "string" },
+        "dayNumber": { "type": "integer" },
+        "intervalDays": { "type": "integer" },
+        "mistakeCount": { "type": "integer" },
+        "nextReviewMillis": { "type": "integer" },
+        "mastered": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["questionId", "questionText", "subject", "dayNumber", "intervalDays", "mistakeCount", "nextReviewMillis", "mastered", "createdAt", "updatedAt"]
+    },
+    "QuestionNote": {
+      "title": "QuestionNote",
+      "description": "Per-user bookmark and personal study note on a question",
+      "type": "object",
+      "properties": {
+        "questionId": { "type": "string" },
+        "bookmarked": { "type": "boolean" },
+        "note": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["questionId", "bookmarked", "createdAt", "updatedAt"]
+    },
+    "VocabProgress": {
+      "title": "VocabProgress",
+      "description": "Per-user spaced progress and bookmark on a vocabulary entry",
+      "type": "object",
+      "properties": {
+        "entryId": { "type": "string" },
+        "dayNumber": { "type": "integer" },
+        "mastered": { "type": "boolean" },
+        "bookmarked": { "type": "boolean" },
+        "reviewCount": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["entryId", "dayNumber", "mastered", "bookmarked", "reviewCount", "updatedAt"]
+    },
+    "DailyProgress": {
+      "title": "DailyProgress",
+      "description": "Per-user Day 1-22 3-pillar streak tracker (Routine + Vocab + QB/MT)",
+      "type": "object",
+      "properties": {
+        "dayNumber": { "type": "integer" },
+        "qbSolved": { "type": "integer" },
+        "mtSolved": { "type": "integer" },
+        "vocabReviewed": { "type": "integer" },
+        "routineDone": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["dayNumber", "qbSolved", "mtSolved", "vocabReviewed", "updatedAt"]
+    },
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "Non-PII public study profile used for friends discovery, leaderboard, and chat avatars",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "bio": { "type": "string" },
+        "targetUnit": { "type": "string" },
+        "batch": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "photoData": { "type": "string", "description": "Compact Base64 JPEG avatar thumbnail" },
+        "streakDays": { "type": "integer" },
+        "completedRoutineDays": { "type": "integer" },
+        "totalMcqSolved": { "type": "integer" },
+        "isPublic": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "streakDays", "completedRoutineDays", "totalMcqSolved", "isPublic", "createdAt", "updatedAt"]
+    },
+    "Friendship": {
+      "title": "Friendship",
+      "description": "Friend request or accepted friendship between two learners, also holding chat thread preview metadata",
+      "type": "object",
+      "properties": {
+        "userIds": { "type": "array" },
+        "requesterId": { "type": "string" },
+        "recipientId": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "accepted"] },
+        "lastMessageText": { "type": "string" },
+        "lastMessageAt": { "type": "string", "format": "date-time" },
+        "lastSenderId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userIds", "requesterId", "recipientId", "status", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Individual real-time message inside an accepted friendship thread",
+      "type": "object",
+      "properties": {
+        "memberUids": { "type": "array" },
+        "senderId": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["memberUids", "senderId", "text", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile (PII owner or super_admin only)"
+    },
+    "/publicProfiles/{userId}": {
+      "schema": { "$ref": "#/entities/PublicProfile" },
+      "description": "Non-PII public learner profiles for friend search, leaderboard, and chat"
+    },
+    "/friendships/{friendshipId}": {
+      "schema": { "$ref": "#/entities/Friendship" },
+      "description": "Friend requests, accepted friendships, and chat preview metadata"
+    },
+    "/friendships/{friendshipId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Real-time 1-to-1 chat messages between accepted friends"
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Role grants managed strictly by super_admin"
+    },
+    "/questions/{questionId}": {
+      "schema": { "$ref": "#/entities/Question" },
+      "description": "Shared org question bank (admin write) and private user questions (owner write)"
+    },
+    "/vaultFiles/{fileId}": {
+      "schema": { "$ref": "#/entities/VaultFile" },
+      "description": "Uploaded file vault registry"
+    },
+    "/customSets/{setId}": {
+      "schema": { "$ref": "#/entities/CustomSet" },
+      "description": "Curated and user-built mixed exam sets"
+    },
+    "/vocabDecks/{deckId}": {
+      "schema": { "$ref": "#/entities/VocabDeck" },
+      "description": "Custom vocabulary deck metadata"
+    },
+    "/users/{userId}/activeSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/ActiveSession" },
+      "description": "User's active exam/practice sessions"
+    },
+    "/users/{userId}/examHistory/{historyId}": {
+      "schema": { "$ref": "#/entities/ExamHistory" },
+      "description": "User's completed exam history"
+    },
+    "/users/{userId}/weakTopics/{topicId}": {
+      "schema": { "$ref": "#/entities/WeakTopic" },
+      "description": "User's spaced repetition weak-topic queue"
+    },
+    "/users/{userId}/questionNotes/{questionId}": {
+      "schema": { "$ref": "#/entities/QuestionNote" },
+      "description": "User's bookmarks and personal question notes"
+    },
+    "/users/{userId}/vocabProgress/{entryId}": {
+      "schema": { "$ref": "#/entities/VocabProgress" },
+      "description": "User's vocabulary mastery progress"
+    },
+    "/users/{userId}/dailyProgress/{dayKey}": {
+      "schema": { "$ref": "#/entities/DailyProgress" },
+      "description": "User's Day 1-22 daily 3-pillar streak progress"
+    }
+  }
+}

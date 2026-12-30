@@ -1,0 +1,276 @@
+1|1|Preposition|Marry to|বিয়ে করা/দেওয়া|
+2|1|Preposition|Stare at|একদৃষ্টে তাকানো|
+3|1|Preposition|Put up with|সহ্য করা|
+4|1|Preposition|Concealed with|দ্বারা আড়াল/গোপন করা|
+5|1|Preposition|Angry with|ব্যক্তির ওপর রাগান্বিত|
+6|1|Preposition|Angry at|আচরণ বা বিষয়ে রাগান্বিত|
+7|1|Preposition|Remind of|মনে করিয়ে দেওয়া|
+8|1|Preposition|Blessed with|আশীর্বাদপুষ্ট|
+9|1|Preposition|Insist on|জোর দেওয়া|
+10|1|Preposition|Wrapped in|মোড়ানো, ঢাকা|
+11|1|Preposition|In year/week|বছরে/সপ্তাহে|
+12|1|Preposition|Reconciliation to|মেনে নেওয়া, সমঝোতা|
+13|1|Preposition|Attention to/heed to|মনোযোগ|
+14|1|Preposition|Renewed / famous for|বিখ্যাত|সঠিক: Renowned (Renewed = নবায়িত)
+15|1|Preposition|conversant with|অবগত, পরিচিত|
+16|1|Preposition|Beyond this point|এই স্থান/বিন্দুর পর|
+17|1|Preposition|In front of|সামনে|
+18|1|Preposition|on time|ঠিক সময়ে|
+19|1|Preposition|in time|যথাসময়ে, সময় শেষের আগে|
+20|1|Preposition|sympathize/condole with|সহানুভূতি/সমবেদনা জানানো|
+21|1|Preposition|Interest in|আগ্রহ|
+22|1|Preposition|Slide into|ধীরে ধীরে ডুবে যাওয়া/পতিত হওয়া|
+23|1|Preposition|familiar with|পরিচিত|
+24|1|Preposition|Divided into|বিভক্ত|
+25|1|Preposition|opposite to|বিপরীত দিকে|
+26|1|Preposition|On TV. / On Air|টিভিতে / সম্প্রচারে|
+27|1|Preposition|Dawned on|হঠাৎ বোধগম্য হওয়া|বইয়ের অর্থ স্পষ্ট নয়
+28|1|Preposition|Ponder/dwell-on|গভীরভাবে চিন্তা করা|
+29|1|Preposition|Instead of|পরিবর্তে|
+30|1|Preposition|Difference between|দুইয়ের মধ্যে পার্থক্য|
+31|1|Preposition|Difference among|অনেকের মধ্যে পার্থক্য|
+32|1|Preposition|parted from|বিচ্ছিন্ন|
+33|1|Preposition|acquitted of|অভিযোগ থেকে খালাস|
+34|1|Preposition|take over|দায়িত্ব গ্রহণ করা|
+35|1|Preposition|Reduce to|খারাপ অবস্থায় পর্যবসিত করা|
+36|1|Preposition|Blame on|দোষ চাপানো|
+37|1|Preposition|Solution to|সমাধান|
+38|1|Preposition|Defend against|বিরুদ্ধে রক্ষা করা|
+39|1|Preposition|lies on|উপর অবস্থিত/নির্ভরশীল|
+40|1|Preposition|Departed from|ছেড়ে যাওয়া, বিচ্যুত হওয়া|
+41|1|Preposition|Discourage from|নিরুৎসাহিত করা|বইয়ে: অনুৎসাহিত
+42|1|Preposition|Escape from|পালিয়ে যাওয়া|
+43|1|Preposition|Discrimination-against|বিরুদ্ধে বৈষম্য|
+44|1|Preposition|originate from|থেকে উৎপত্তি|
+45|1|Preposition|welcome to|স্বাগতম|
+46|1|Preposition|excuse/pertext for|অজুহাত|সঠিক: pretext
+47|1|Preposition|led to|দিকে ধাবিত করা|
+48|1|Preposition|smile on|প্রসন্ন হওয়া, অনুকূল হওয়া|
+49|1|Preposition|suffer from|ভোগা|
+50|1|Preposition|Retired from|অবসরপ্রাপ্ত|
+51|1|Preposition|Refrain/Abstain from|বিরত থাকা|
+52|1|Preposition|Agree/Accord/complied with|সঙ্গে একমত/মেনে চলা|
+53|1|Preposition|Agree/Assented to|প্রস্তাবে রাজি হওয়া|
+54|1|Preposition|Ran into debt|ঋণে জড়িয়ে পড়া|
+55|1|Preposition|proud/Boast of|গর্ব করা|
+56|1|Preposition|pride in|গর্ব|
+57|1|Preposition|Fantasize about|কল্পনা করা|
+58|1|Preposition|Detrimental/prijudicial to|ক্ষতিকর|সঠিক: prejudicial
+59|1|Preposition|Depend/count/Rely on|নির্ভর করা|
+60|1|Preposition|Descend on|আক্রমণ করা, চড়াও হওয়া|
+61|1|Preposition|confine to|সীমাবদ্ধ রাখা|
+62|1|Preposition|entrusted with|দায়িত্বপ্রাপ্ত|
+63|1|Preposition|True to|বিশ্বস্ত|
+64|1|Preposition|Allude to|পরোক্ষভাবে উল্লেখ করা|বইয়ে: উদ্ধৃতি
+65|1|Preposition|opted for|বেছে নেওয়া|
+66|1|Preposition|At the end of the month|মাসশেষে|
+67|1|Preposition|cut down|কমানো|
+68|1|Preposition|check in|নাম নিবন্ধন করে প্রবেশ করা|
+69|1|Preposition|Difficult to|করা কঠিন|
+70|2|Preposition|Appeal for|আবেদন|
+71|2|Preposition|Akin to|সমজাতীয়, সদৃশ|
+72|2|Preposition|focus on|মনোনিবেশ করা|
+73|2|Preposition|frown upon|ভ্রুকুটি করা, অপছন্দ করা|
+74|2|Preposition|look into|তদন্ত করা|
+75|2|Preposition|look up|(অভিধানে) শব্দ খোঁজা|
+76|2|Preposition|look after|দেখাশোনা করা|
+77|2|Preposition|Distinguish between|পার্থক্য করা|
+78|2|Preposition|import into|আমদানি করা|
+79|2|Preposition|export to|রপ্তানি করা|
+80|2|Preposition|Blushed with shame|লজ্জায় লাল হওয়া|
+81|2|Preposition|conscious/aware of|সচেতন|
+82|2|Preposition|Accomplished/expert in|দক্ষ|
+83|2|Preposition|Affiliated with|অধিভুক্ত|
+84|2|Preposition|commence on, begin, start|শুরু করা|
+85|2|Preposition|adhere/inclination/heed to|লেগে থাকা / ঝোঁক / মনোযোগ|
+86|2|Preposition|negligent in|অমনোযোগী, অবহেলাপরায়ণ|
+87|2|Preposition|Responsible to|ব্যক্তির কাছে দায়বদ্ধ|
+88|2|Preposition|Responsible for|কাজের জন্য দায়ী|
+89|2|Preposition|supplied with|সরবরাহকৃত|
+90|2|Preposition|Ten to one|খুব সম্ভবত|
+91|2|Preposition|skim through|চোখ বুলানো|
+92|2|Preposition|at an hour|ঘণ্টায়|শুদ্ধ প্রয়োগ: per hour / an hour
+93|2|Preposition|component of|উপাদান|
+94|2|Preposition|laugh/Jeer/exulted at|উপহাস করা / উল্লাস করা|
+95|2|Preposition|call of -cancel|বাতিল করা, প্রত্যাহার|সঠিক: call off
+96|2|Preposition|intrude/break into|জোর করে প্রবেশ|
+97|2|Preposition|Prompt in|তৎপর, চটপটে|বইয়ে: চালু
+98|2|Preposition|Dispense with|ছাড়াই চলা, বাদ দেওয়া|
+99|2|Preposition|truimph over|জয়ী হওয়া|সঠিক: triumph
+100|2|Preposition|turn up|হাজির হওয়া|
+101|2|Preposition|form of/kind of|প্রকার|
+102|2|Preposition|comming toward|এগিয়ে আসা|সঠিক: coming
+103|2|Preposition|Devoted/heed to|মগ্ন থাকা, নিবেদিত|
+104|2|Preposition|Appoint to|(পদে) নিয়োগ দেওয়া|
+105|2|Preposition|cure of = come round|আরোগ্য|
+106|2|Preposition|Guess about|অনুমান করা|প্রচলিত: guess at
+107|2|Preposition|Drop off|ঝরে পড়া|
+108|2|Preposition|Right to|অধিকার|
+109|2|Preposition|Ashamed of|লজ্জিত|বইয়ে: লজ্জিত/লজিত (ছাপা অস্পষ্ট)
+110|2|Preposition|vested with|অধিকারপ্রাপ্ত|
+111|2|Preposition|sit for exam|পরীক্ষায় বসা|
+112|2|Preposition|accustomed/used to|অভ্যস্ত|
+113|2|Preposition|Behind the tree|গাছের পেছনে|
+114|2|Preposition|Succumb to|নতি স্বীকার করা|
+115|2|Preposition|Delve into|গভীরভাবে অনুসন্ধান করা|বইয়ে: জড়িত
+116|2|Preposition|Believe in|বিশ্বাস করা|
+117|2|Preposition|on internet|ইন্টারনেটে|
+118|2|Preposition|Good at /Quick at|দক্ষ|
+119|2|Preposition|Bad at/Deficient in|অদক্ষ / ঘাটতিপূর্ণ|
+120|2|Preposition|Die for|(দেশ) এর জন্য মরা|
+121|2|Preposition|Die of|রোগে মরা|
+122|2|Preposition|Die by|কোনো কিছু দ্বারা মরা|
+123|2|Preposition|Die from overeating|অতিভোজনে মরা|
+124|2|Preposition|put/blow out|নিভিয়ে ফেলা|
+125|2|Preposition|Hanker after|পেছনে ছোটা, লালায়িত হওয়া|
+126|2|Preposition|Presented with|উপহার পাওয়া|
+127|2|Preposition|Sense of|অনুভূতি|
+128|2|Preposition|complain to|কাছে অভিযোগ করা|
+129|2|Preposition|Annoyed/Angry-at|কাজের ওপর রাগ|
+130|2|Preposition|On 15 August = At 3.45|১৫ আগস্টে = ৩টা ৪৫ মিনিটে|তারিখে on, সময়ে at
+131|2|Preposition|comment/remark on|মন্তব্য|
+132|2|Preposition|lapsed into|ডুবে যাওয়া, পতিত হওয়া|
+133|2|Preposition|invest in|বিনিয়োগ করা|বইয়ে: বিনিময়
+134|2|Preposition|Prejudice Against|বিরুদ্ধে কুসংস্কার/পক্ষপাত|
+135|2|Preposition|Debarred from|থেকে বহিষ্কৃত/বঞ্চিত|
+136|2|Preposition|Result in|ফলস্বরূপ ঘটা|
+137|2|Preposition|complice in|মন্দ কাজে সহযোগী|সঠিক: accomplice / complicit
+138|2|Preposition|Part of|অংশ|
+139|3|Preposition|last for long =|দীর্ঘস্থায়ী|
+140|3|Preposition|Immune to|প্রতিরোধী|
+141|3|Preposition|Keen on|আগ্রহী, অনুরাগী|
+142|3|Preposition|confusion about/over|বিভ্রান্তি, সন্দেহ|
+143|3|Preposition|consist of- made of|গঠিত|
+144|3|Preposition|on foot|পায়ে হেঁটে|
+145|3|Preposition|By far|অনেক গুণে, সর্বতোভাবে|বইয়ে: খুব সম্ভবত
+146|3|Preposition|charged with/accused of|অভিযুক্ত|
+147|3|Preposition|witness to|সাক্ষী|
+148|3|Preposition|Dispensed with|বাদ দেওয়া|
+149|3|Preposition|oppose to|বিরোধিতা করা|শুদ্ধ: oppose / opposed to
+150|3|Preposition|Due to|কারণে|
+151|3|Preposition|coincide with|মিলে যাওয়া|
+152|3|Preposition|get on with-adjust|মানিয়ে চলা|
+153|3|Preposition|in time within the budget.|বাজেটের মধ্যে যথাসময়ে|
+154|3|Preposition|In general|সাধারণত|
+155|3|Preposition|closest in|কাছাকাছি|
+156|3|Preposition|climed over.|ডিঙিয়ে যাওয়া|সঠিক: climbed
+157|3|Preposition|impressed by|মুগ্ধ|
+158|3|Preposition|expose to|উন্মুক্ত/প্রকাশ করা|
+159|3|Preposition|marvel/surprise/astonished at|বিস্মিত হওয়া|
+160|3|Preposition|At a great speed|দ্রুত গতিতে|
+161|3|Preposition|In the highway|মহাসড়কে|শুদ্ধ: on the highway
+162|3|Preposition|Generalize from|থেকে সাধারণীকরণ করা|বইয়ে: সহজীকরণ
+163|3|Preposition|Affection for|স্নেহ, ভালোবাসা|
+164|3|Preposition|infested with|উপদ্রবে আক্রান্ত|
+165|3|Preposition|yeild to-give in|বশ্যতা স্বীকার করা|সঠিক: yield
+166|3|Preposition|enthusiasm for- taste for|আগ্রহ, রুচি|
+167|3|Preposition|alternative to|বিকল্প|
+168|3|Preposition|Notice of-sight of|খেয়াল করা / দৃষ্টিগোচর হওয়া|
+169|3|Preposition|Ran along the road|রাস্তার পাশ দিয়ে দৌড়ানো|
+170|3|Preposition|Allergic to- callous/indifferent to|অ্যালার্জি আছে / উদাসীন|Allergic ≠ indifferent
+171|3|Preposition|pie for-penalty for|জরিমানা / শাস্তি|pie সম্ভবত pay (মাশুল দেওয়া)
+172|3|Preposition|conspicuous for|জন্য সুস্পষ্ট/উল্লেখযোগ্য|
+173|3|Preposition|enowed with|গুণে ভূষিত|সঠিক: endowed
+174|3|Preposition|Arrived at|পৌঁছানো|
+175|3|Preposition|liking/eminence/fondness for|পছন্দ / খ্যাতি / অনুরাগ|
+176|3|Preposition|By → Anytime/day/hour/week)|by-এর প্রয়োগ: সময়/দিন/ঘণ্টা/সপ্তাহ হিসেবে|
+177|3|Preposition|Beneath|নিচে|
+178|3|Preposition|Guilty of|দোষী|
+179|3|Preposition|conform to|সঙ্গে সঙ্গতি রাখা|বইয়ে: গঠন
+180|3|Preposition|Resolve to|সংকল্প|
+181|3|Preposition|Related to-Relevent to|সম্পর্কিত / প্রাসঙ্গিক|সঠিক: Relevant
+182|3|Preposition|pleased at|সন্তুষ্ট|
+183|3|Preposition|short of|অভাবে, কম|
+184|3|Preposition|Authority on|বিষয়ে বিশেষজ্ঞ|বইয়ে: দায়িত্বপ্রাপ্ত
+185|3|Preposition|Admit of|অবকাশ রাখা|বইয়ে: স্বীকার
+186|3|Preposition|Defer/prohibited from|বিরত / নিষিদ্ধ|সঠিক: Deter from
+187|3|Preposition|prevent from|বাধা দেওয়া, রক্ষা করা|
+188|3|Preposition|fall into|পতিত হওয়া|
+189|3|Preposition|Belong to|অধিকারে থাকা|
+190|3|Preposition|leave of|অনুমতি/ছুটি|বইয়ে: ত্যাগ করা
+191|3|Preposition|Far beyond means|সাধ্যের অনেক বাইরে|
+192|3|Preposition|come about|ঘটা|
+193|3|Preposition|inquiry into|তদন্ত|
+194|3|Preposition|Fun of|মজা, উপহাস|
+195|3|Preposition|Amenable/Bound to|বাধ্য, অনুগত|
+196|3|Preposition|For Sale|বিক্রির জন্য|
+197|3|Preposition|Hand in hand|একসাথে হাত মিলিয়ে|
+198|3|Preposition|Guard against|সতর্ক থাকা|
+199|3|Preposition|For years - for ages|বছরের পর বছর|
+200|3|Preposition|Built of|দ্বারা নির্মিত|
+201|3|Preposition|preside over|সভাপতিত্ব করা|
+202|3|Preposition|in reply-in return|উত্তরে / বিনিময়ে|
+203|3|Preposition|In dispensable to|অত্যাবশ্যকীয়|সঠিক: Indispensable
+204|3|Preposition|Obstacle to|বাধা|
+205|3|Preposition|conducive/beneficial to|উপকারী, সহায়ক|
+206|3|Preposition|Hand over|হস্তান্তর|
+207|3|Preposition|Remedy for|প্রতিকার|
+208|4|Preposition|Delivered in|প্রদান (বক্তৃতা ইত্যাদি)|
+209|4|Preposition|Apologize for|ক্ষমা চাওয়া|
+210|4|Preposition|identical with|অভিন্ন, একই|
+211|4|Preposition|Subversive to|ধ্বংসাত্মক, ক্ষতিকর|বইয়ে: পক্ষে
+212|4|Preposition|worried about|দুশ্চিন্তাগ্রস্ত|
+213|4|Preposition|Assured of|আশ্বস্ত|
+214|4|Preposition|Advantage of|সুবিধা|
+215|4|Preposition|Stand before-Appear|হাজির হওয়া|
+216|4|Preposition|call in a doctor|ডাক্তার ডাকা|
+217|4|One Word Substitution|Skeptical — doubtful|সন্দেহপ্রবণ|
+218|4|One Word Substitution|Disnctive — idiology of oneself|স্বতন্ত্র|সঠিক: Distinctive, ideology
+219|4|One Word Substitution|cardiologist — heart specialist|হৃদরোগ বিশেষজ্ঞ|
+220|4|One Word Substitution|ophthalmologist — eye specialist.|চক্ষু বিশেষজ্ঞ|
+221|4|One Word Substitution|vegetarian — eat only vegetable|নিরামিষভোজী|
+222|4|One Word Substitution|Cartographers — who draw map|মানচিত্রকর|
+223|4|One Word Substitution|Nocturnal — active in night|নিশাচর|
+224|4|One Word Substitution|Euphemism|খারাপ শব্দের পরিবর্তে সুন্দর শব্দ; সুভাষণ|
+225|4|One Word Substitution|Plagiarism|অন্যের লেখা চুরি|
+226|4|One Word Substitution|epilogue — ending speech|উপসংহার, সমাপনী ভাষণ|
+227|4|One Word Substitution|arboriculture — planting tree|বৃক্ষ রোপণ ও পরিচর্যা বিদ্যা|
+228|4|One Word Substitution|Oncology|টিউমার/ক্যান্সার বিদ্যা|
+229|4|One Word Substitution|Malignancy|মরণব্যাধি, মারাত্মক টিউমার|
+230|4|One Word Substitution|Philanthropist|মানবপ্রেমী|
+231|4|One Word Substitution|Pediatric|শিশুরোগ সংক্রান্ত|
+232|4|One Word Substitution|mediator|মধ্যস্থতাকারী|
+233|4|One Word Substitution|Anthropology — study of Mankind|নৃবিজ্ঞান|
+234|4|One Word Substitution|legend — story of old hero and God|কিংবদন্তি|
+235|4|One Word Substitution|Architect — who design house...|স্থপতি|
+236|4|One Word Substitution|Apostate — who don't believe religion|ধর্মত্যাগী|Apostate = যে ধর্ম ত্যাগ করে
+237|4|One Word Substitution|Misologist — who hates knowledge|জ্ঞানবিদ্বেষী|
+238|4|One Word Substitution|stoic — emotionless|আবেগসংযমী, নির্বিকার|
+239|4|One Word Substitution|pallbearers — who carry coffin|শববাহক|
+240|4|One Word Substitution|Ascetic — who practices self-discipline|সন্ন্যাসী, তপস্বী|
+241|4|One Word Substitution|Syntax — formation of sentence|বাক্যতত্ত্ব|
+242|4|One Word Substitution|opaque — Unclear-ambiguous|অস্বচ্ছ, দ্ব্যর্থক|
+243|4|One Word Substitution|semantics — meaning|শব্দার্থবিদ্যা|
+244|4|One Word Substitution|Diaspora|প্রবাসী জনগোষ্ঠী; দেশত্যাগ|
+245|4|One Word Substitution|polygamy — having many wife|বহুবিবাহ|
+246|4|One Word Substitution|omnivorous — eat all thing|সর্বভুক|
+247|4|One Word Substitution|omnipotent|সর্বশক্তিমান|
+248|4|One Word Substitution|Dramatist — playwright|নাট্যকার|
+249|4|One Word Substitution|Bully|কথা বা কাজে কাউকে আঘাত করা; উৎপীড়ক|
+250|4|One Word Substitution|Travelogue — writing about travel|ভ্রমণকাহিনী|
+251|4|One Word Substitution|orator — who gives public speech|বাগ্মী, বক্তা|
+252|4|One Word Substitution|hyperbole — overstatement|অতিরঞ্জন|
+253|4|One Word Substitution|Scowl|রাগী চোখে তাকানো|
+254|4|One Word Substitution|Archery — arrow|ধনুর্বিদ্যা|
+255|4|One Word Substitution|Bibliophile — who loves books|গ্রন্থপ্রেমী|
+256|4|One Word Substitution|Netizen — who use internet|ইন্টারনেট ব্যবহারকারী|
+257|4|One Word Substitution|Misogynist — who hates women|নারীবিদ্বেষী|
+258|4|One Word Substitution|cannibal — who eats human flesh|নরখাদক|
+259|4|One Word Substitution|Genocide|গণহত্যা|
+260|4|One Word Substitution|Affidavit — written statement in court|হলফনামা|
+261|4|One Word Substitution|iconoclast — who breaks image|মূর্তিভঙ্গকারী; প্রথাবিরোধী|
+262|4|One Word Substitution|Patriot — who loves his country|দেশপ্রেমিক|
+263|4|One Word Substitution|centenary — 100 years|শতবার্ষিকী|
+264|4|One Word Substitution|Errand — short Journey|ছোট কাজে যাতায়াত, ফরমাশ|
+265|4|One Word Substitution|capricious — sudden change|খামখেয়ালি|
+266|4|One Word Substitution|postscript — end massage of letter|পুনশ্চ|সঠিক: message
+267|4|One Word Substitution|Terminator — end sentence|সমাপ্তকারী|
+268|4|One Word Substitution|pseudonym|ছদ্মনাম|বইয়ে: কল্পিত নাম
+269|4|One Word Substitution|Bankrupt — unable to pay debt|দেউলিয়া|
+270|4|One Word Substitution|Seismology — study of earthquakes|ভূকম্পবিদ্যা|
+271|4|One Word Substitution|optimist — hopeful-sanguine|আশাবাদী|
+272|4|One Word Substitution|pessimist|হতাশাবাদী|
+273|4|One Word Substitution|fable — animal story with morality|নীতিকথা|
+274|4|One Word Substitution|aborigines — original inhabitants|আদিবাসী|
+275|4|One Word Substitution|Biography — life story written by other|জীবনী|
+276|4|One Word Substitution|Auto biography — life story written by myself|আত্মজীবনী|

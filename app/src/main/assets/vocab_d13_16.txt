@@ -1,0 +1,266 @@
+829|13|Parts of Speech|Warning (noun)|সতর্ক করা|
+830|13|Parts of Speech|Warn (verb)|সতর্ক করা|
+831|13|Parts of Speech|Beauty (noun)|সুন্দর|
+832|13|Parts of Speech|Beautiful (adj.)|সুন্দর|
+833|13|Parts of Speech|Beautify (verb)|সুন্দর|
+834|13|Parts of Speech|Ability (noun)|সক্ষম|
+835|13|Parts of Speech|Able (adj.)|সক্ষম|
+836|13|Parts of Speech|enable (verb)|সক্ষম|
+837|13|Parts of Speech|Strength (noun)|শক্তি|
+838|13|Parts of Speech|strong (adj.)|শক্তি|
+839|13|Parts of Speech|strengthen (verb)|শক্তি|
+840|13|Parts of Speech|laudable (adj.)|প্রশংসা|
+841|13|Parts of Speech|laud (verb)|প্রশংসা|
+842|13|Parts of Speech|ambition (noun)|লক্ষ্য, উচ্চাকাঙ্ক্ষা|
+843|13|Parts of Speech|ambitious (adj.)|লক্ষ্য, উচ্চাকাঙ্ক্ষা|
+844|13|Parts of Speech|False (noun)|মিথ্যা|False সাধারণত adjective
+845|13|Parts of Speech|falsify (verb)|মিথ্যা|False সাধারণত adjective
+846|13|Parts of Speech|foment (verb)|সেঁক দেওয়া|
+847|13|Spelling|Meditative|ধ্যানমগ্ন|
+848|13|Spelling|conscience|বিবেক|
+849|13|Spelling|exhausting|ক্লান্তিকর|
+850|13|Spelling|irritating|বিরক্তিকর|
+851|13|Spelling|Irrational|অযৌক্তিক|
+852|13|Spelling|reluctantly|অনিচ্ছাসত্ত্বে|
+853|13|Spelling|pessimistic|হতাশাবাদী|
+854|13|Spelling|catalogue|তালিকা|
+855|13|Spelling|hypothetically|অনুমানসাপেক্ষে|
+856|13|Spelling|separation|বিচ্ছেদ|
+857|13|Spelling|bewildering|হতবুদ্ধিকর|
+858|13|Spelling|persistent|অবিচল|
+859|13|Spelling|amateurs|শৌখিন ব্যক্তিরা|
+860|13|Spelling|skepticism|সংশয়বাদ|
+861|13|Spelling|severity|তীব্রতা, কঠোরতা|
+862|13|Spelling|consistency|সামঞ্জস্য|
+863|13|Spelling|passionate|আবেগপ্রবণ|
+864|13|Spelling|colossal|বিশাল|
+865|13|Spelling|obnoxious|অত্যন্ত বিরক্তিকর|
+866|13|Spelling|spontaneous|স্বতঃস্ফূর্ত|
+867|13|Spelling|eccentric|খামখেয়ালি|
+868|13|Spelling|uninterrupted|নিরবচ্ছিন্ন|
+869|13|Spelling|auspicious|শুভ|
+870|13|Spelling|spacious|প্রশস্ত|
+871|13|Spelling|obsessed|আচ্ছন্ন|
+872|13|Spelling|irreproachable|অনিন্দ্য|
+873|13|Spelling|inferring|অনুমান করা|
+874|13|Spelling|affluent|ধনী|
+875|13|Spelling|recurrence|পুনরাবৃত্তি|
+876|13|Spelling|Ascertain|নিশ্চিতভাবে জানা|
+877|13|Spelling|acquiesce|মৌন সম্মতি দেওয়া|
+878|13|Spelling|ambassador|রাষ্ট্রদূত|
+879|13|Spelling|aquarium|মাছ রাখার কাচাধার|
+880|13|Spelling|abbreviation|সংক্ষিপ্ত রূপ|
+881|13|Spelling|annihilate|ধ্বংস করা|
+882|13|Spelling|accommodation|থাকার ব্যবস্থা|
+883|13|Spelling|amateur|শৌখিন|
+884|13|Spelling|ambiguous|দ্ব্যর্থক|
+885|13|Spelling|archaeology|প্রত্নতত্ত্ব|
+886|13|Spelling|assessment|মূল্যায়ন|
+887|13|Spelling|admission|ভর্তি, প্রবেশ|
+888|13|Spelling|anemia|রক্তাল্পতা|
+889|13|Spelling|altogether|সম্পূর্ণভাবে|
+890|13|Spelling|achieve|অর্জন করা|
+891|13|Spelling|accompany|সঙ্গে যাওয়া|
+892|13|Spelling|accrue|জমা হওয়া|
+893|13|Spelling|acquisition|অর্জন|
+894|13|Spelling|adequate|পর্যাপ্ত|
+895|13|Spelling|alliance|মৈত্রী, জোট|
+896|13|Spelling|anonymous|বেনামি|
+897|13|Spelling|anxiety|উদ্বেগ|
+898|14|Spelling|abhorrence|তীব্র ঘৃণা|
+899|14|Spelling|abstinence|সংযম|
+900|14|Spelling|acceleration|ত্বরণ|
+901|14|Spelling|acclamation|সোল্লাস অনুমোদন|
+902|14|Spelling|accomplishment|সাফল্য|
+903|14|Spelling|agglomerate|একত্রে জড়ো করা|
+904|14|Spelling|aggression|আগ্রাসন|
+905|14|Spelling|apparatus|যন্ত্রপাতি|
+906|14|Spelling|artillery|কামান, গোলন্দাজ বাহিনী|
+907|14|Spelling|acquiesce|মেনে নেওয়া|
+908|14|Spelling|affiliation|অধিভুক্তি|
+909|14|Spelling|aggravate|অবনতি ঘটানো|
+910|14|Spelling|anniversary|বার্ষিকী|
+911|14|Spelling|accumulation|সঞ্চয়|
+912|14|Spelling|acquaintance|পরিচিতি|
+913|14|Spelling|attendance|উপস্থিতি|
+914|14|Spelling|assassination|গুপ্তহত্যা|
+915|14|Spelling|accessories|আনুষঙ্গিক সামগ্রী|
+916|14|Spelling|aggressive|আক্রমণাত্মক|
+917|14|Spelling|announcement|ঘোষণা|
+918|14|Spelling|assurance|আশ্বাস|
+919|14|Spelling|alleviation|উপশম|
+920|14|Spelling|adolescence|কৈশোর|
+921|14|Spelling|acquisition|অর্জন|
+922|14|Spelling|appreciate|প্রশংসা করা|
+923|14|Spelling|astronauts|নভোচারীরা|
+924|14|Spelling|acclaimed|প্রশংসিত|
+925|14|Spelling|accelerate|গতি বাড়ানো|
+926|14|Spelling|Barrack|সেনানিবাস|
+927|14|Spelling|brilliant|মেধাবী, উজ্জ্বল|
+928|14|Spelling|bourgeoisie|বুর্জোয়া শ্রেণি|
+929|14|Spelling|buffalo|মহিষ|
+930|14|Spelling|baccalaureate|স্নাতক ডিগ্রি|
+931|14|Spelling|Competition|প্রতিযোগিতা|
+932|14|Spelling|champagne|শ্যাম্পেন (পানীয়)|
+933|14|Spelling|cemetery|কবরস্থান|
+934|14|Spelling|chancellor|আচার্য|
+935|14|Spelling|colleague|সহকর্মী|
+936|14|Spelling|commission|কমিশন|
+937|14|Spelling|committee|সমিতি|
+938|14|Spelling|conceive|ধারণা করা|
+939|14|Spelling|curriculum|পাঠ্যক্রম|
+940|14|Spelling|curvaceous|সুডৌল|
+941|14|Spelling|commit|(অপরাধ) করা, অঙ্গীকার করা|
+942|14|Spelling|committee|কমিটি|
+943|14|Spelling|callous|নির্দয়, উদাসীন|
+944|14|Spelling|conscience|বিবেক|
+945|14|Spelling|carrier|বাহক|
+946|14|Spelling|courier|বার্তাবাহক|
+947|14|Spelling|cafeteria|ক্যাফেটেরিয়া|
+948|14|Spelling|challenge|চ্যালেঞ্জ, প্রতিদ্বন্দ্বিতার আহ্বান|
+949|14|Spelling|characteristic|বৈশিষ্ট্য|
+950|14|Spelling|chauffeur|গাড়িচালক|
+951|14|Spelling|collision|সংঘর্ষ|
+952|14|Spelling|commission|দপ্তরি, আয়োগ|
+953|14|Spelling|conscious|সচেতন|
+954|14|Spelling|counselor|পরামর্শদাতা|
+955|14|Spelling|cheque|চেক|
+956|14|Spelling|catastrophe|মহাবিপর্যয়|
+957|14|Spelling|Diarhea|উদরাময়|সঠিক: Diarrhoea / Diarrhea
+958|14|Spelling|dilemma|উভয়সংকট|
+959|14|Spelling|diligent|পরিশ্রমী|
+960|14|Spelling|discipline|শৃঙ্খলা|
+961|14|Spelling|deleterious|ক্ষতিকর|
+962|14|Spelling|deference|শ্রদ্ধা, বশ্যতা|
+963|14|Spelling|diphtheria|ডিপথেরিয়া|
+964|14|Spelling|dexterous|নিপুণ|
+965|14|Spelling|Diagnosis|রোগ নির্ণয়|
+966|14|Spelling|doctrinaire|মতান্ধ|
+967|15|Spelling|decision|সিদ্ধান্ত|
+968|15|Spelling|deceive|প্রতারণা করা|
+969|15|Spelling|demonstrate|প্রদর্শন করা|
+970|15|Spelling|discrimination|বৈষম্য|
+971|15|Spelling|development|উন্নয়ন|
+972|15|Spelling|destitute|নিঃস্ব|
+973|15|Spelling|Embarrassment|বিব্রতবোধ|
+974|15|Spelling|embassy|দূতাবাস|
+975|15|Spelling|exaggerate|অতিরঞ্জিত করা|
+976|15|Spelling|exiguous|অতি সামান্য|
+977|15|Spelling|extraneous|অপ্রাসঙ্গিক, বহিরাগত|
+978|15|Spelling|embarrass|বিব্রত করা|
+979|15|Spelling|equilibrium|ভারসাম্য|
+980|15|Spelling|ecstasy|পরমানন্দ|
+981|15|Spelling|efficient|দক্ষ|
+982|15|Spelling|enroll|ভর্তি/তালিকাভুক্ত করা|
+983|15|Spelling|exclamatory|বিস্ময়সূচক|
+984|15|Spelling|exemplary|অনুকরণীয়|
+985|15|Spelling|encyclopedia|বিশ্বকোষ|
+986|15|Spelling|epidemic|মহামারি|
+987|15|Spelling|embellished|অলংকৃত|
+988|15|Spelling|eccentric|খামখেয়ালি|
+989|15|Spelling|entertainment|বিনোদন|
+990|15|Spelling|endeavor|প্রচেষ্টা|
+991|15|Spelling|Fahrenheit|ফারেনহাইট|
+992|15|Spelling|fulfill|পূরণ করা|
+993|15|Spelling|fourteen|চৌদ্দ|
+994|15|Spelling|fullness|পূর্ণতা|
+995|15|Spelling|factitious|কৃত্রিম|
+996|15|Spelling|foreign|বিদেশি|
+997|15|Spelling|Gazette|সরকারি গেজেট|
+998|15|Spelling|gazetteer|ভৌগোলিক অভিধান|
+999|15|Spelling|grammar|ব্যাকরণ|
+1000|15|Spelling|guarantee|নিশ্চয়তা|
+1001|15|Spelling|gymnasium|ব্যায়ামাগার|
+1002|15|Spelling|geology|ভূতত্ত্ব|
+1003|15|Spelling|grieve|শোক করা|
+1004|15|Spelling|garrison|দুর্গরক্ষী সেনাদল|
+1005|15|Spelling|guerrilla|গেরিলা যোদ্ধা|
+1006|15|Spelling|Helicopter|হেলিকপ্টার|
+1007|15|Spelling|homogeneous|সমজাতীয়|
+1008|15|Spelling|heterogeneous|ভিন্নজাতীয়|
+1009|15|Spelling|hurricane|প্রবল ঘূর্ণিঝড়|
+1010|15|Spelling|humorous|রসাত্মক|
+1011|15|Spelling|hygienic|স্বাস্থ্যসম্মত|
+1012|15|Spelling|hallucination|অলীক প্রত্যক্ষণ|
+1013|15|Spelling|hostility|শত্রুতা|
+1014|15|Spelling|hindrance|বাধা|
+1015|15|Spelling|height|উচ্চতা|
+1016|15|Spelling|hypocrisy|ভণ্ডামি|
+1017|15|Spelling|Indigenous|দেশীয়, আদিবাসী|
+1018|15|Spelling|indispensable|অপরিহার্য|
+1019|15|Spelling|inference|অনুমিত সিদ্ধান্ত|
+1020|15|Spelling|irresistible|অদম্য|
+1021|15|Spelling|independence|স্বাধীনতা|
+1022|15|Spelling|indiscriminately|নির্বিচারে|
+1023|15|Spelling|ideology|মতাদর্শ|
+1024|15|Spelling|immense|বিশাল|
+1025|15|Spelling|interrupt|বাধা দেওয়া|
+1026|15|Spelling|irrelevant|অপ্রাসঙ্গিক|
+1027|15|Spelling|indelibility|অমোচনীয়তা|
+1028|15|Spelling|instantaneous|তাৎক্ষণিক|
+1029|15|Spelling|intellectual|বুদ্ধিজীবী|
+1030|15|Spelling|installation|স্থাপন|
+1031|15|Spelling|inaugurate|উদ্বোধন করা|
+1032|15|Spelling|Lieutenant|লেফটেন্যান্ট|
+1033|15|Spelling|locomotive|রেল ইঞ্জিন|
+1034|15|Spelling|Messenger|বার্তাবাহক|
+1035|15|Spelling|message|বার্তা|
+1036|16|Spelling|millennium|সহস্রাব্দ|
+1037|16|Spelling|misspell|ভুল বানান করা|
+1038|16|Spelling|maintenance|রক্ষণাবেক্ষণ|
+1039|16|Spelling|miscellaneous|বিবিধ|
+1040|16|Spelling|Mediterranean|ভূমধ্যসাগরীয়|
+1041|16|Spelling|mountebank|ভণ্ড, হাতুড়ে|
+1042|16|Spelling|millionaire|কোটিপতি|
+1043|16|Spelling|malnourished|অপুষ্ট|
+1044|16|Spelling|monolingual|একভাষী|
+1045|16|Spelling|mausoleum|সমাধিসৌধ|
+1046|16|Spelling|Occasion|উপলক্ষ|
+1047|16|Spelling|occur|ঘটা|
+1048|16|Spelling|occurrence|ঘটনা|
+1049|16|Spelling|ominous|অশুভ|
+1050|16|Spelling|oppressive|নিপীড়নমূলক|
+1051|16|Spelling|Privilege|বিশেষ সুবিধা|
+1052|16|Spelling|possession|দখল, মালিকানা|
+1053|16|Spelling|pneumonia|নিউমোনিয়া|
+1054|16|Spelling|penicillin|পেনিসিলিন|
+1055|16|Spelling|progressive|প্রগতিশীল|
+1056|16|Spelling|psychology|মনোবিজ্ঞান|
+1057|16|Spelling|parliament|সংসদ|
+1058|16|Spelling|perseverance|অধ্যবসায়|
+1059|16|Spelling|personal|ব্যক্তিগত|
+1060|16|Spelling|personnel|কর্মিবৃন্দ|
+1061|16|Spelling|pigeon|কবুতর|
+1062|16|Spelling|pneumonia|ফুসফুসের প্রদাহ|
+1063|16|Spelling|proceed|অগ্রসর হওয়া|
+1064|16|Spelling|passenger|যাত্রী|
+1065|16|Spelling|pigeon|পায়রা|
+1066|16|Spelling|parallel|সমান্তরাল|
+1067|16|Spelling|phenomenon|ঘটনা, বিস্ময়কর বিষয়|
+1068|16|Spelling|possessor|অধিকারী|
+1069|16|Spelling|Procession|শোভাযাত্রা|
+1070|16|Spelling|Quarrel|ঝগড়া|
+1071|16|Spelling|quarrelsome|ঝগড়াটে|
+1072|16|Spelling|questionnaire|প্রশ্নমালা|
+1073|16|Spelling|Restaurant|রেস্তোরাঁ|
+1074|16|Spelling|Recurrence|পুনরাবৃত্তি|
+1075|16|Spelling|Receive|গ্রহণ করা|
+1076|16|Spelling|resistance|প্রতিরোধ|
+1077|16|Spelling|reputation|সুনাম|
+1078|16|Spelling|Renaissance|নবজাগরণ|
+1079|16|Spelling|relentless|নিরলস, নির্মম|
+1080|16|Spelling|rehearsal|মহড়া|
+1081|16|Spelling|repetition|পুনরাবৃত্তি|
+1082|16|Spelling|relief|স্বস্তি, ত্রাণ|
+1083|16|Spelling|religious|ধর্মীয়|
+1084|16|Spelling|separate|আলাদা|
+1085|16|Spelling|satellite|উপগ্রহ|
+1086|16|Spelling|seize|আটক করা|
+1087|16|Spelling|secretariat|সচিবালয়|
+1088|16|Spelling|sovereign|সার্বভৌম|
+1089|16|Spelling|Superstition|কুসংস্কার|
+1090|16|Spelling|suppression|দমন|
+1091|16|Spelling|sustainability|টেকসই হওয়ার ক্ষমতা|
+1092|16|Spelling|succession|ধারাবাহিকতা, উত্তরাধিকার|
+1093|16|Spelling|simultaneously|একই সঙ্গে|
+1094|16|Spelling|segregate|পৃথক করা|

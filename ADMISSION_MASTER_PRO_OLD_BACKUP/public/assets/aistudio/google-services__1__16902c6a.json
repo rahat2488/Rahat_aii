@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "953307253562",
+    "firebase_url": "https://rahat-addmission-default-rtdb.firebaseio.com",
+    "project_id": "rahat-addmission",
+    "storage_bucket": "rahat-addmission.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953307253562:android:99545b4f6fadeb05a41e03",
+        "android_client_info": {
+          "package_name": "com.rahat.rahataddmition"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "953307253562-nccime2k1lt9es4v4d7e1pkqqqkl0s48.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfXljy2bfIdsZNup2lOT5OVra5-JJqKDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "953307253562-nccime2k1lt9es4v4d7e1pkqqqkl0s48.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

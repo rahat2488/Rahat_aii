@@ -1,0 +1,50 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Shared Brand Accents inspired by the attached Rahat AI logo
+val GoldBright = Color(0xFFF2CB6B)
+val GoldBurnished = Color(0xFFC9932A)
+val GoldDeep = Color(0xFF936511)
+val CrimsonRoyal = Color(0xFF9E212B)
+val CrimsonSoft = Color(0xFFE05A66)
+val EmeraldDeep = Color(0xFF0F5C4D)
+val EmeraldBright = Color(0xFF34B89B)
+
+// LIGHT Theme (Scholarly Ivory)
+val LightBg = Color(0xFFF9F6EE)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceAlt = Color(0xFFF2ECE0)
+val LightSurfaceHigh = Color(0xFFEAE1CF)
+val LightOnBg = Color(0xFF131922)
+val LightOnMuted = Color(0xFF566070)
+val LightOutline = Color(0xFFDCD3C2)
+
+// DARK Theme (Royal Obsidian matching app icon)
+val DarkBg = Color(0xFF0A0D12)
+val DarkSurface = Color(0xFF131822)
+val DarkSurfaceAlt = Color(0xFF1A2230)
+val DarkSurfaceHigh = Color(0xFF232D3F)
+val DarkOnBg = Color(0xFFF4EFE4)
+val DarkOnMuted = Color(0xFFA7B0C0)
+val DarkOutline = Color(0xFF2B3548)
+
+// SEPIA Theme (Warm Reading Paper)
+val SepiaBg = Color(0xFFF3E9D6)
+val SepiaSurface = Color(0xFFFAF2E4)
+val SepiaSurfaceAlt = Color(0xFFEBE0C8)
+val SepiaSurfaceHigh = Color(0xFFE2D3B5)
+val SepiaOnBg = Color(0xFF2B1F14)
+val SepiaOnMuted = Color(0xFF6B5742)
+val SepiaOutline = Color(0xFFD4C2A3)
+val SepiaPrimary = Color(0xFF8A5616)
+val SepiaSecondary = Color(0xFF34624B)
+
+// AMOLED Theme (True Pure Black OLED)
+val AmoledBg = Color(0xFF000000)
+val AmoledSurface = Color(0xFF08090C)
+val AmoledSurfaceAlt = Color(0xFF101319)
+val AmoledSurfaceHigh = Color(0xFF191E28)
+val AmoledOnBg = Color(0xFFF5F3EC)
+val AmoledOnMuted = Color(0xFF9AA4B4)
+val AmoledOutline = Color(0xFF242B38)

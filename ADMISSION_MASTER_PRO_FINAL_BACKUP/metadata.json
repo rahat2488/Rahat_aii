@@ -1,0 +1,6 @@
+{
+  "name": "রাহাত অ্যাডমিশন",
+  "description": "বিশ্ববিদ্যালয় ভর্তি প্রস্তুতির পূর্ণাঙ্গ স্টাডি ও OMR পরীক্ষা অ্যাপ — রাহাত অ্যাডমিশন",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
